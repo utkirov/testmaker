@@ -26,6 +26,26 @@ python -m http.server 8777
 
 `file://` не подойдёт — `fetch('questions.json')` упрётся в CORS.
 
+## Деплой на GitHub Pages
+
+Репозиторий уже готов, сборка не нужна — Pages отдаёт `index.html` из корня.
+Пустой `.nojekyll` отключает Jekyll, который иначе съедает файлы с подчёркиванием.
+
+```bash
+gh auth login
+```
+
+```bash
+gh repo create testmaker --public --source=. --push
+```
+
+Затем в репозитории: Settings → Pages → Source: **Deploy from a branch** →
+ветка `master`, папка `/ (root)`. Через минуту сайт живёт на
+`https://<логин>.github.io/testmaker/`. Дальше каждый `git push` выкатывает сам.
+
+Относительный путь `fetch('questions.json')` работает и на подпути — править
+ничего не нужно.
+
 ## Деплой на Vercel
 
 Конфиг не нужен: `index.html` лежит в корне, Vercel отдаст его как статику.
