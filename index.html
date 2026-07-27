@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="uz" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#143026">
+<title>Ibodati Islomiya — Test</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+/* ---------- палитра с логотипа ---------- */
+:root{
+  --brand:#3BAE4F; --brand-2:#55C46A; --brand-deep:#2E8C3F;
+  --ok:#3BAE4F; --bad:#E05252;
+  --r:16px; --r-lg:22px;
+  --ease:cubic-bezier(.22,.8,.28,1);
+}
+:root[data-theme="dark"]{
+  --bg:#143026; --bg-2:#0F251D; --surface:#1B3D30; --surface-2:#24503F;
+  --fg:#EAF3EC; --fg-dim:#93B3A2; --line:#2A5A46;
+  --accent:var(--brand); --on-accent:#0C1F17;
+  --ok-bg:rgba(59,174,79,.18); --bad-bg:rgba(224,82,82,.16);
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+:root[data-theme="light"]{
+  --bg:#F2F7F3; --bg-2:#E4EFE7; --surface:#FFFFFF; --surface-2:#EDF5EF;
+  --fg:#122C21; --fg-dim:#5C7A6B; --line:#D5E5DA;
+  --accent:var(--brand-deep); --on-accent:#FFFFFF;
+  --ok-bg:rgba(46,140,63,.12); --bad-bg:rgba(200,60,60,.10);
+  --shadow:0 8px 24px rgba(20,48,38,.10);
+}
+
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg)}
+body{
+  margin:0;
+  padding:14px 16px calc(28px + env(safe-area-inset-bottom)) 16px;
+  min-height:100dvh;
+  background:
+    radial-gradient(120% 60% at 50% -10%, var(--bg-2) 0%, transparent 60%),
+    var(--bg);
+  color:var(--fg);
+  font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  transition:background-color .35s var(--ease), color .35s var(--ease);
+  overflow-x:hidden;
+}
+@media (min-width:640px){
+  body{max-width:560px;margin:0 auto;padding-top:28px;font-size:17px}
+}
+
+/* ---------- шапка ---------- */
+.top{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.logo{width:34px;height:34px;flex:none}
+.logo path{
+  fill:none;stroke:var(--accent);stroke-width:13;
+  stroke-linecap:butt;stroke-linejoin:miter;
+  stroke-dasharray:180;stroke-dashoffset:180;
+  animation:draw .9s var(--ease) forwards;
+}
+.logo path:nth-child(2){animation-delay:.12s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.brandname{font-weight:700;letter-spacing:-.01em;flex:1;font-size:15px}
+.tbtn{
+  width:38px;height:38px;flex:none;display:grid;place-items:center;
+  border:1px solid var(--line);background:var(--surface);color:var(--fg);
+  border-radius:50%;cursor:pointer;font-size:17px;
+  transition:transform .3s var(--ease),background-color .3s var(--ease);
+}
+.tbtn:active{transform:scale(.9)}
+
+/* ---------- типографика ---------- */
+h1{font-size:26px;line-height:1.15;letter-spacing:-.02em;margin:0 0 6px}
+h2{font-size:17px;margin:22px 0 10px;letter-spacing:-.01em}
+.q{font-size:20px;line-height:1.35;letter-spacing:-.01em;margin:2px 0 18px;font-weight:650}
+p.hint{color:var(--fg-dim);margin:0 0 4px;font-size:14.5px}
+.tag{
+  display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.04em;
+  text-transform:uppercase;color:var(--accent);
+  background:var(--ok-bg);padding:4px 10px;border-radius:99px;margin-bottom:12px;
+}
+
+/* ---------- экраны ---------- */
+.screen{animation:enter .38s var(--ease) both}
+@keyframes enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.stagger>*{animation:enter .42s var(--ease) both;animation-delay:calc(var(--i,0)*55ms + 60ms)}
+
+/* ---------- чипы ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--fg);
+  border-radius:99px;padding:9px 15px;font:inherit;font-size:14px;cursor:pointer;
+  transition:background-color .25s var(--ease),color .25s var(--ease),
+             border-color .25s var(--ease),transform .18s var(--ease);
+}
+.chip:active{transform:scale(.94)}
+.chip[aria-pressed="true"]{
+  background:var(--accent);color:var(--on-accent);border-color:transparent;font-weight:600;
+}
+.chip b{opacity:.6;font-weight:inherit;margin-left:3px}
+
+/* ---------- варианты ответа ---------- */
+.opt{
+  position:relative;display:block;width:100%;text-align:left;
+  background:var(--surface);color:var(--fg);
+  border:1.5px solid var(--line);border-radius:var(--r);
+  padding:15px 46px 15px 16px;margin:10px 0;font:inherit;line-height:1.4;cursor:pointer;
+  transition:transform .18s var(--ease),border-color .28s var(--ease),
+             background-color .28s var(--ease);
+}
+.opt:active:not(:disabled){transform:scale(.985)}
+.opt:disabled{cursor:default;opacity:1}
+.opt::after{
+  content:"";position:absolute;right:16px;top:50%;width:20px;height:20px;
+  margin-top:-10px;border-radius:50%;opacity:0;transform:scale(.4);
+  transition:opacity .3s var(--ease),transform .35s var(--ease);
+  background-size:13px;background-repeat:no-repeat;background-position:center;
+}
+.opt.ok{border-color:var(--ok);background:var(--ok-bg);animation:pop .45s var(--ease)}
+.opt.ok::after{
+  opacity:1;transform:scale(1);background-color:var(--ok);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 13l6 6L20 5'/%3E%3C/svg%3E");
+}
+.opt.bad{border-color:var(--bad);background:var(--bad-bg);animation:shake .4s var(--ease)}
+.opt.bad::after{
+  opacity:1;transform:scale(1);background-color:var(--bad);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E");
+}
+.opt.dim{opacity:.45}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.035)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}
+  40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}
+
+/* ---------- прогресс ---------- */
+.meta{display:flex;justify-content:space-between;align-items:center;
+  color:var(--fg-dim);font-size:13px;font-variant-numeric:tabular-nums}
+.meta b{color:var(--accent)}
+.bar{height:6px;background:var(--surface-2);border-radius:99px;overflow:hidden;margin:8px 0 18px}
+.bar>i{display:block;height:100%;border-radius:99px;
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand-2));
+  transition:width .5s var(--ease)}
+
+/* ---------- пояснение ---------- */
+.why{
+  font-size:14.5px;line-height:1.5;color:var(--fg-dim);
+  background:var(--surface);border-left:3px solid var(--accent);
+  border-radius:0 var(--r) var(--r) 0;padding:13px 15px;margin-top:16px;
+  animation:enter .35s var(--ease) both;animation-delay:.1s;
+}
+.why .verdict{display:block;font-weight:700;margin-bottom:5px;color:var(--fg)}
+.why .verdict.no{color:var(--bad)}
+.why .verdict.yes{color:var(--ok)}
+
+/* ---------- кнопка ---------- */
+button.main{
+  width:100%;background:var(--accent);color:var(--on-accent);border:0;
+  border-radius:var(--r);padding:17px;font:650 16.5px/1 inherit;cursor:pointer;
+  margin-top:18px;box-shadow:var(--shadow);
+  transition:transform .18s var(--ease),filter .2s var(--ease);
+  animation:enter .4s var(--ease) both;animation-delay:.18s;
+}
+button.main:active{transform:scale(.97);filter:brightness(1.08)}
+button.ghost{background:transparent;color:var(--fg-dim);box-shadow:none;
+  border:1.5px solid var(--line);margin-top:10px}
+
+/* ---------- результат ---------- */
+.ring{display:block;margin:8px auto 4px;width:184px;height:184px}
+.ring circle{fill:none;stroke-width:13;stroke-linecap:round}
+.ring .track{stroke:var(--surface-2)}
+.ring .fill{stroke:var(--accent);transition:stroke-dashoffset 1.1s var(--ease) .15s;
+  transform:rotate(-90deg);transform-origin:50% 50%}
+.ring text{fill:var(--fg);font:700 40px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  font-variant-numeric:tabular-nums}
+.ring .sub{fill:var(--fg-dim);font-size:13px;font-weight:500}
+.score{display:flex;gap:10px;margin:16px 0 4px}
+.score>div{flex:1;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r);padding:14px 8px;text-align:center;font-size:12.5px;color:var(--fg-dim)}
+.score b{display:block;font-size:26px;line-height:1.25;color:var(--fg);font-variant-numeric:tabular-nums}
+.verdict-card{background:var(--surface);border-radius:var(--r);padding:15px;
+  margin:14px 0 4px;font-size:15px;border:1px solid var(--line)}
+.wrong{background:var(--surface);border-radius:var(--r);border:1px solid var(--line);
+  border-left:3px solid var(--bad);padding:14px 15px;margin:12px 0}
+.wrong .t{font-weight:650;line-height:1.35;margin-bottom:9px}
+.wrong .a{font-size:14px;margin-top:5px;color:var(--fg-dim)}
+.wrong .a i{font-style:normal;font-weight:600}
+.wrong .why{margin-top:11px;background:transparent;border:0;padding:0;animation:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::after{animation:none!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<div class="top">
+  <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+    <path d="M8 44 L29 20 L50 44 L71 20 L92 44"/>
+    <path d="M8 80 L29 56 L50 80 L71 56 L92 80"/>
+  </svg>
+  <span class="brandname">Ibodati Islomiya</span>
+  <button class="tbtn" id="theme" aria-label="Mavzuni almashtirish">◐</button>
+</div>
+<div id="app"><p class="hint">Yuklanmoqda…</p></div>
+
+<script>
+/* ---------- Telegram + тема ---------- */
+const tg = window.Telegram?.WebApp;
+tg?.ready(); tg?.expand();
+const buzz = t => tg?.HapticFeedback?.notificationOccurred?.(t);
+const tap  = () => tg?.HapticFeedback?.impactOccurred?.('light');
+
+const root = document.documentElement;
+const setTheme = t => {
+  root.dataset.theme = t;
+  localStorage.setItem('theme', t);
+  const bg = getComputedStyle(root).getPropertyValue('--bg').trim();
+  document.querySelector('meta[name=theme-color]').content = bg;
+  // ponytail: 6.1+ only — старые клиенты просто игнорируют, ловить версию незачем
+  try { tg?.setHeaderColor?.(bg); tg?.setBackgroundColor?.(bg); } catch {}
+};
+setTheme(localStorage.getItem('theme')
+  || tg?.colorScheme
+  || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+document.getElementById('theme').onclick = () => {
+  tap(); setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+};
+
+/* ---------- утилиты ---------- */
+const app = document.getElementById('app');
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+// ponytail: Fisher-Yates — sort(()=>Math.random()-.5) даёт кривое распределение
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+let BANK = [], quiz = [], idx = 0, wrong = [], right = 0;
+let pickSec = null, pickCount = 20;
+
+fetch('questions.json').then(r => r.json()).then(d => { BANK = d; start(); })
+  .catch(() => app.innerHTML = '<p class="hint">Savollar yuklanmadi (questions.json).</p>');
+
+/* ---------- старт ---------- */
+function start() {
+  tg?.BackButton?.hide();
+  const secs = [...new Set(BANK.map(q => q.sec))]
+    .map(s => [s, BANK.filter(q => q.sec === s).length])
+    .sort((a, b) => b[1] - a[1]);
+  const counts = [10, 20, 40, BANK.length];
+  app.innerHTML = `
+    <div class="screen stagger">
+      <h1 style="--i:0">Bilimingizni sinang</h1>
+      <p class="hint" style="--i:1">Kitob asosida ${BANK.length} ta savol. Bo‘lim va savollar sonini tanlang.</p>
+      <h2 style="--i:2">Bo‘lim</h2>
+      <div class="chips" id="secs" style="--i:3">
+        <button class="chip" data-t="" aria-pressed="${!pickSec}">Barchasi<b>${BANK.length}</b></button>
+        ${secs.map(([t, n]) => `<button class="chip" data-t="${esc(t)}" aria-pressed="${pickSec === t}">${esc(t)}<b>${n}</b></button>`).join('')}
+      </div>
+      <h2 style="--i:4">Savollar soni</h2>
+      <div class="chips" id="counts" style="--i:5">
+        ${counts.map(c => `<button class="chip" data-c="${c}" aria-pressed="${pickCount === c}">${c === BANK.length ? 'Hammasi' : c}</button>`).join('')}
+      </div>
+      <button class="main" id="go" style="--i:6">Testni boshlash</button>
+    </div>`;
+
+  const pick = (box, fn) => box.onclick = e => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    tap();
+    [...box.children].forEach(c => c.setAttribute('aria-pressed', c === b));
+    fn(b);
+  };
+  pick($('secs'), b => pickSec = b.dataset.t || null);
+  pick($('counts'), b => pickCount = +b.dataset.c);
+  $('go').onclick = begin;
+}
+
+function begin() {
+  tap();
+  const pool = BANK.filter(q => !pickSec || q.sec === pickSec);
+  quiz = shuffle(pool.slice()).slice(0, Math.min(pickCount, pool.length)).map(q => {
+    const opts = q.options.map((text, i) => ({ text, ok: i === q.answer }));
+    shuffle(opts);
+    return { ...q, opts };
+  });
+  idx = 0; right = 0; wrong = [];
+  tg?.BackButton?.show(); tg?.BackButton?.onClick(start);
+  render();
+}
+
+/* ---------- вопрос ---------- */
+function render() {
+  const q = quiz[idx];
+  app.innerHTML = `
+    <div class="screen">
+      <div class="meta"><span>${idx + 1} / ${quiz.length}</span><span><b>${right}</b> to‘g‘ri</span></div>
+      <div class="bar"><i style="width:${idx / quiz.length * 100}%"></i></div>
+      <span class="tag">${esc(q.topic)}</span>
+      <div class="q">${esc(q.q)}</div>
+      <div id="opts" class="stagger">
+        ${q.opts.map((o, i) => `<button class="opt" data-i="${i}" style="--i:${i}">${esc(o.text)}</button>`).join('')}
+      </div>
+      <div id="fb"></div>
+    </div>`;
+  $('opts').onclick = e => {
+    const b = e.target.closest('.opt');
+    if (b && !b.disabled) answer(+b.dataset.i);
+  };
+}
+
+function answer(i) {
+  const q = quiz[idx], correct = q.opts[i].ok;
+  correct ? right++ : wrong.push({ q, chosen: q.opts[i].text });
+  buzz(correct ? 'success' : 'error');
+  [...$('opts').children].forEach((b, j) => {
+    b.disabled = true;
+    if (q.opts[j].ok) b.classList.add('ok');
+    else if (j === i) b.classList.add('bad');
+    else b.classList.add('dim');
+  });
+  $('opts').parentNode.querySelector('.bar>i').style.width = (idx + 1) / quiz.length * 100 + '%';
+  $('opts').parentNode.querySelector('.meta b').textContent = right;
+
+  const last = idx === quiz.length - 1;
+  $('fb').innerHTML = `
+    <div class="why">
+      <span class="verdict ${correct ? 'yes' : 'no'}">${correct ? 'To‘g‘ri' : 'Noto‘g‘ri'}</span>
+      ${esc(q.why || '')}
+    </div>
+    <button class="main" id="nx">${last ? 'Natijani ko‘rish' : 'Keyingi savol'}</button>`;
+  $('nx').onclick = () => { tap(); idx++; last ? result() : render(); };
+  $('nx').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+}
+
+/* ---------- результат ---------- */
+function result() {
+  tg?.BackButton?.hide();
+  const bad = quiz.length - right, pct = Math.round(right / quiz.length * 100);
+  const C = 2 * Math.PI * 62;
+  buzz(pct >= 60 ? 'success' : 'warning');
+  app.innerHTML = `
+    <div class="screen stagger">
+      <h1 style="--i:0">Natija</h1>
+      <svg class="ring" viewBox="0 0 148 148" style="--i:1">
+        <circle class="track" cx="74" cy="74" r="62"/>
+        <circle class="fill" cx="74" cy="74" r="62"
+                stroke-dasharray="${C}" stroke-dashoffset="${C}"/>
+        <text x="74" y="72" text-anchor="middle" id="pctText">0%</text>
+        <text x="74" y="94" text-anchor="middle" class="sub">${right} / ${quiz.length}</text>
+      </svg>
+      <div class="score" style="--i:2">
+        <div><b style="color:var(--ok)">${right}</b>to‘g‘ri</div>
+        <div><b style="color:var(--bad)">${bad}</b>noto‘g‘ri</div>
+        <div><b>${quiz.length}</b>jami</div>
+      </div>
+      <div class="verdict-card" style="--i:3">${
+        pct >= 90 ? '🌿 Ajoyib! Bilimingiz mustahkam.' :
+        pct >= 70 ? '👍 Yaxshi natija. Xatolarni ko‘rib chiqing.' :
+        pct >= 50 ? '📖 O‘rtacha. Takrorlash foydali bo‘ladi.' :
+                    '🕮 Mavzuni qaytadan o‘rganish tavsiya etiladi.'}</div>
+      ${bad ? `<h2 style="--i:4">Xatolar ustida ishlash (${bad})</h2>` + wrong.map((w, k) => `
+        <div class="wrong" style="--i:${5 + Math.min(k, 6)}">
+          <div class="t">${esc(w.q.q)}</div>
+          <div class="a">Sizning javobingiz: <i style="color:var(--bad)">${esc(w.chosen)}</i></div>
+          <div class="a">To‘g‘ri javob: <i style="color:var(--ok)">${esc(w.q.options[w.q.answer])}</i></div>
+          <div class="why">${esc(w.q.why || '')}</div>
+        </div>`).join('') : ''}
+      <button class="main" id="again">Yana bir bor</button>
+      <button class="main ghost" id="home">Bo‘limni o‘zgartirish</button>
+    </div>`;
+
+  requestAnimationFrame(() => {
+    document.querySelector('.ring .fill').style.strokeDashoffset = C * (1 - pct / 100);
+  });
+  countUp($('pctText'), pct);
+  $('again').onclick = () => { tap(); begin(); };
+  $('home').onclick = () => { tap(); start(); };
+}
+
+// ponytail: свой rAF-счётчик — 8 строк против анимации CSS counter(), которую Safari не тянет
+function countUp(el, to) {
+  const t0 = performance.now(), dur = 1000;
+  const step = t => {
+    const p = Math.min(1, (t - t0) / dur);
+    el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))) + '%';
+    if (p < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+</script>
+</body>
+</html>

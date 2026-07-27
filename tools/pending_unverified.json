@@ -1,0 +1,2186 @@
+[
+ {
+  "topic": "Ahkomi shar'iya",
+  "q": "Shariat hukmlari qay-u joyda bayon qilinmishdur?",
+  "options": [
+   "Faqat ilmi fiqh kitoblarining o'zida",
+   "Oyati karima va hadisi shariflarda",
+   "Faqat mujtahidlarning fatvolarida",
+   "Sahobalarning rivoyatlaridagina"
+  ],
+  "answer": 1,
+  "why": "Kitobda: \"Shariat hukumlari qay-u joyda bayon qilinmishdur? Javob: oyati karimalarda va hadisi shariflarda\" deb aytilur. Fiqh kitoblari esa shul ikki manbadan chiqarilg'on hukmlarni bayon qilur."
+ },
+ {
+  "topic": "Mazhab va taqlid",
+  "q": "Mujtahid bo'lmag'on kishi shariat hukmlarida na tariqa amal qilur?",
+  "options": [
+   "O'zining aqli birla ijtihod qilib amal qilur",
+   "Har bir mas'alada o'zi hukm chiqarur",
+   "Hech qaysi mazhabg'a tobe' bo'lmas",
+   "Bir mujtahidning mazhabig'a tobe' bo'lur"
+  ],
+  "answer": 3,
+  "why": "Kitobda: \"Bir mujtahidning mazhabag'a tobe' bo'lub har mas'alada shul mujtahidning mazhabi birla amal qilurlar\" deyilur. Mujtahid bo'lmag'on kishi oyat va hadislardan hukmlarni o'zi chiqara olmas."
+ },
+ {
+  "topic": "Mujtahidlar",
+  "q": "Mashhur to'rt mujtahiddan Imomi Molik hazratlarining ismlari qaysidur?",
+  "options": [
+   "Muhammad ibn Idris",
+   "Ahmad ibn Xanbal",
+   "Molik ibn Anas",
+   "Nu'mon ibn Sobit"
+  ],
+  "answer": 2,
+  "why": "Kitobda to'rt mujtahid sanalg'onda: \"3- Imomi Molik ibn Anas rahmatULLOHI ALAYHI\" deb keltirilur. Muhammad ibn Idris esa Imomi Shofi'i hazratlaridur."
+ },
+ {
+  "topic": "Mazhablar ixtilofi",
+  "q": "Imomi Shofi'i mazhabida erkak kishining xotun badanini ushlamog'i tahoratg'a nechuk ta'sir qilur?",
+  "options": [
+   "Tahoratni buzadur",
+   "Tahoratni buzmaydur",
+   "Faqat g'uslni buzadur",
+   "Hech ta'sir qilmaydur"
+  ],
+  "answer": 0,
+  "why": "Ixtilofli mas'alalarga misol keltirilganda: \"Imomi A'zam Abu Xanifaning mazhabida erkak kishi xotunning badanini ushlamog'i tahoratni buzmaydur. Imomi Shofi'i mazhabida buzadur\" deyilur."
+ },
+ {
+  "topic": "Mazhab ahli",
+  "q": "Bir mazhab ahli ikkinchi mazhab ahlig'a nechuk munosabatda bo'lmog'i lozimdur?",
+  "options": [
+   "Alardan tamom uzoq turmoqlari kerakdur",
+   "Do'st va yaqin tutmaklari lozimdur",
+   "Dushman tutmaklari lozim bo'lur",
+   "Alarni kofir deb bilmoqlari kerakdur"
+  ],
+  "answer": 1,
+  "why": "Kitobda: \"Har mazhabning ahli ikkinchi mazhabning ahlini do'st va yaqin tutmakligi lozimdur. Bir-birlarini dushman tutmaklari aslo durust emasdur, chunki musulmonlar bir-birlariga qarindosh va birodardurlar\" deyilur."
+ },
+ {
+  "topic": "Tahoratning farzlari",
+  "q": "Tahoratda yuz yuvg'onda peshona tarafida qay-u yerdan boshlab yuvmoq lozimdur?",
+  "options": [
+   "Soch chiqadurg'on yerdan boshlab",
+   "Peshonaning eng o'rtasidan boshlab",
+   "Burun ildizining ustidan boshlab",
+   "Ikki qoshning ustidan boshlab"
+  ],
+  "answer": 0,
+  "why": "Kitobda: \"Peshona tarafida soch chiqadurg'on yerdan nyak ostigacha va ham bir quloqdan ikkinchi quloqg'acha bor yerini hammasini yuvmoq lozimdur\" deb bayon qilinur."
+ },
+ {
+  "topic": "Tahoratning farzlari",
+  "q": "Tahoratda qo'llar qay-u yerdan qay-u yerigacha yuvulur?",
+  "options": [
+   "Panja uchidan bilakg'acha",
+   "Faqat panjalarning o'zigacha",
+   "Panja uchidan tirsakg'acha",
+   "Tirsakdan yelka boshig'acha"
+  ],
+  "answer": 2,
+  "why": "Kitobda: \"Panjalarning uchidan tirsakg'acha yuvulur, tirsaklarni o'zlarini ham qo'shub yuvulur\" deyilur. Tirnoq ostiga va panjalar orasiga suv yetmasdan qolmaslig'i ham ta'kidlanur."
+ },
+ {
+  "topic": "Tahoratning farzlari",
+  "q": "Tahoratda oyoqlarning qancha yeri yuvulur?",
+  "options": [
+   "Faqat oyoq panjalarigacha",
+   "Tovondan tizzalarigacha",
+   "Boldirlaridan tizzalarigacha",
+   "Panja uchidan tufuqg'acha"
+  ],
+  "answer": 3,
+  "why": "Kitobda: \"Panja uchidan ikki tufuqg'acha, tufuqni o'zi ham qo'shulub yuvulur\" deb aytilur. Oyoq yuvg'on holda panjalarining orasig'a ham suv yetkurmak lozimdur."
+ },
+ {
+  "topic": "Tahoratning sunnatlari",
+  "q": "Boshning sochi o'sgan yerining hammasig'a mas'h tortmoq qaysi hukmdadur?",
+  "options": [
+   "Vojib hukmida bo'lur",
+   "Sunnat hukmida bo'lur",
+   "Farz hukmida bo'lur",
+   "Mustahab hukmida bo'lur"
+  ],
+  "answer": 1,
+  "why": "Kitobda: \"Boshning sochi o'sgan yerining to'rt bo'lagidan bir bo'lagig'a mas'h tortmoq farzdur, hammasiga mas'h tortmoq sunnatdur\" deyilur."
+ },
+ {
+  "topic": "Tahoratning sunnatlari",
+  "q": "Tahoratda misvak topilmag'on holda na qilinur?",
+  "options": [
+   "Barmog'i birla tishlarini pok qilur",
+   "Tishlarini yuvmasdan qo'ya berur",
+   "Og'zini uch martaba chayqab qo'yur",
+   "Sunnatni butunlay tark qilib qo'yur"
+  ],
+  "answer": 0,
+  "why": "Tahoratning sunnatlari sanalg'onda: \"misvak tutmak, misvak bo'lmag'on holda barmog'i birla tishlarini pok qilur\" deb keltirilur."
+ },
+ {
+  "topic": "Tahoratning sunnatlari",
+  "q": "Quloqning tashqarisig'a qaysi barmoq birla mas'h tortiladur?",
+  "options": [
+   "Nomsiz barmoq birla",
+   "O'rta barmoq birla",
+   "Bosh barmoq birla",
+   "Chinchaloq barmoq birla"
+  ],
+  "answer": 2,
+  "why": "Kitobda: \"o'rta barmoq yuqorisidagi barmoq birla qulog'ining ichiga mas'h tortmak va bosh barmoq birla quloqning tashqarisig'a mas'h tortmak\" deb bayon qilinur."
+ },
+ {
+  "topic": "Tahoratning mustahablari",
+  "q": "Tahorat qilg'on holda quyidagi amallarning qaysi biri mustahabdur?",
+  "options": [
+   "Suvni boshqa kishig'a oldurmak",
+   "Dunyo so'zlarini so'zlashib turmak",
+   "Pastroq va nam yerda o'lturmak",
+   "Qiblag'a ro'baru bo'lub turmak"
+  ],
+  "answer": 3,
+  "why": "Kitobda mustahab besh ish sanalur: liboslarig'a suv sachramaydurg'on baland yerda turmak, qiblag'a ro'baru bo'lub turmak, suvni o'z qo'li birla olmak va boshqalar. Dunyo so'zini so'zlamak esa makruh sanalmishdur."
+ },
+ {
+  "topic": "Tahorat duolari",
+  "q": "O'ng qo'lni yuvmakda o'qiladurg'on duoda na tilanur?",
+  "options": [
+   "Amal daftarini o'ngdan olmoq",
+   "Jannat isidan bahra olmoq",
+   "Do'zax o'ti azobidan qutulmoq",
+   "Rahmat va barakatg'a yetmoq"
+  ],
+  "answer": 0,
+  "why": "Ul duoning ma'nosi kitobda shunday berilur: \"qiyomat kunida amalim daftarini o'ng qo'limdan berub yengil hisob birla hisob qilg'il\"."
+ },
+ {
+  "topic": "Tahorat duolari",
+  "q": "Burung'a suv olg'onda o'qiladurg'on duoda na so'ralur?",
+  "options": [
+   "Amal daftarini o'ng qo'ldan bermak",
+   "Rahmat birla o'rab, barakatlarni tushurmak",
+   "Jannat isini isqatib, do'zaxdan saqlamak",
+   "Qiyomat kunida yengil hisob birla hisoblamak"
+  ],
+  "answer": 2,
+  "why": "Ul duoning ma'nosi: \"Ey, bor Xudoyo, manga jannat isini isqatg'il va mani do'zax isidan saqlag'il!\" Rahmat va barakat tilagi esa boshg'a mas'h tortg'onda o'qilur."
+ },
+ {
+  "topic": "Tahoratda makruh amallar",
+  "q": "Tahorat qilg'onda quyidagi ishlarning qaysi biri makruhdur?",
+  "options": [
+   "Uch martabadan yuvmoq",
+   "Qiblag'a qarab turmoq",
+   "Misvak birla tishlarni yuvmoq",
+   "Suvni isrof qilib yubormoq"
+  ],
+  "answer": 3,
+  "why": "Makruh ishlar sanalg'onda birinchisi: \"suvni ko'p ishlatib isrof qilmak\" deb keltirilur. Misvak tutmak va qiblag'a qarab turmak esa sunnat va mustahab amallardandur."
+ },
+ {
+  "topic": "Tahoratda makruh amallar",
+  "q": "Tahorat qilg'onda burnini qaysi qo'l birla qoqmak makruhdur?",
+  "options": [
+   "O'ng qo'l birla qoqmak",
+   "Chap qo'l birla qoqmak",
+   "Ikki qo'l birla qoqmak",
+   "Yeng uchi birla qoqmak"
+  ],
+  "answer": 0,
+  "why": "Makruh ishlar orasida: \"burnini o'ng qo'l birla qoqmoq\" deb aytilur. Sunnatlar bayonida esa burunni chap qo'l birla qoqmoq ko'rsatilmishdur."
+ },
+ {
+  "topic": "Tahoratni buzuvchi amallar",
+  "q": "Uyqu tahoratni qay holda buzadur?",
+  "options": [
+   "O'ltirg'on holda mudrasa",
+   "Yotub yo suyanib uxlasa",
+   "Bir oz ko'zini yumsa",
+   "Namoz ichinda esnasa"
+  ],
+  "answer": 1,
+  "why": "Tahoratni buzadurg'on ishlar orasida: \"yotub yo bir narsag'a tamom suyanib uyqug'a ketmak\" deb keltirilur."
+ },
+ {
+  "topic": "Tahoratni buzuvchi amallar",
+  "q": "Bir kishining badanidan ter chiqsa, tahorati nechuk bo'lur?",
+  "options": [
+   "Tahorati albatta buzulur",
+   "Tahorati darhol ketadur",
+   "Tahorati buzulmas",
+   "Tahorati shubhali bo'lur"
+  ],
+  "answer": 2,
+  "why": "Kitobda so'ralur: \"badandan ter chiqsa yo ko'zdan yosh kelsa yo qo'li birla avratini tutsa, yo xotunining badanini ushlasa tahorat buzulurmi? Javob: Buzulmas\"."
+ },
+ {
+  "topic": "Betahorat kishi",
+  "q": "Betahorat kishi Kalomi Sharifni qay tariqa ushlamog'i durust bo'lur?",
+  "options": [
+   "Ichki varaqlaridan tutub",
+   "Har qanday holatda tutub",
+   "Ochiq turg'on sahifasidan tutub",
+   "Yopishmag'on muqovasidan tutub"
+  ],
+  "answer": 3,
+  "why": "Kitobda: \"Durust bo'lmas, ammo muqova ustida muqovaga yopishmag'an holda bo'lsa ushlamak durust bo'lur\" deyilur."
+ },
+ {
+  "topic": "Betahorat kishi",
+  "q": "Tahoratsiz kishig'a masjidg'a kirmak va qabristong'a bormak durust bo'lurmi?",
+  "options": [
+   "Ikkisi ham durust bo'lur",
+   "Ikkisi ham durust bo'lmas",
+   "Faqat masjidg'a durust bo'lur",
+   "Faqat qabristong'a durust bo'lur"
+  ],
+  "answer": 0,
+  "why": "Kitobda: \"Tahoratsiz kishig'a masjidga kirmak, qabristonga bormak durust bo'lurmi? Javob: Durust bo'lur\" deb aytilur. Junub kishig'a esa masjidg'a kirmak durust bo'lmas."
+ },
+ {
+  "topic": "Mahsig'a mas'h",
+  "q": "Musofir kishi mahsig'a necha soatg'acha mas'h tortadur?",
+  "options": [
+   "48 soatg'acha",
+   "72 soatg'acha",
+   "24 soatg'acha",
+   "96 soatg'acha"
+  ],
+  "answer": 1,
+  "why": "Kitobda: \"musofir kishi uch kun kecha-kunduz, ya'ni 72 soatgacha mas'h tortadur\" deyilur. Muqim kishi uchun esa 24 soat belgilanmishdur."
+ },
+ {
+  "topic": "Mahsig'a mas'h",
+  "q": "Mahsig'a mas'h tortmak muddati qay-u vaqtdan hisob qilinur?",
+  "options": [
+   "Mahsini oyoqg'a kiyg'on vaqtidan",
+   "Birinchi namoz o'qig'on vaqtidan",
+   "Tahoratning buzulg'on vaqtidan",
+   "Kunning botg'on vaqtidan"
+  ],
+  "answer": 2,
+  "why": "Kitobda: \"Ul tariqa emas, balki mas'hning kiymak uchun qiling'on tahoratning buzulg'on vaqtidan hisob qilinur\" deb aniq bayon qilinur."
+ },
+ {
+  "topic": "Mahsig'a mas'h",
+  "q": "Mahsining mas'h muddati tamom bo'lsa, kishi tahoratlik holda na qilmog'i kerak bo'lur?",
+  "options": [
+   "Mahsini yechib oyoqni yuvmak",
+   "Butun badang'a g'usl qilmak",
+   "Yangi mahsi sotib olib kiymak",
+   "Hech bir amal qilmasdan turmak"
+  ],
+  "answer": 0,
+  "why": "Kitobda: \"Agar tahoratli vaqtida bo'lsa mahsini tortib olib faqat oyoqni o'zini yuvib mahsini kiymak kerak\" deyilur. Tahoratsiz vaqtda bo'lsa tahoratni butun qilmak lozim bo'lur."
+ },
+ {
+  "topic": "Jabira",
+  "q": "Jarohatg'a suv yetkurmak zarar qiladurg'on bo'lsa, uning ustig'a na qo'yulur?",
+  "options": [
+   "Yumshoq oq paxta qo'yulur",
+   "Bir hovuch tuproq qo'yulur",
+   "Jabira, ya'ni latta qo'yulur",
+   "Yangi qizdirilg'on kul qo'yulur"
+  ],
+  "answer": 2,
+  "why": "Kitobda: \"jarohatning ustig'a jabira, ya'ni latta, qog'ozg'a o'xshash bir narsa qo'yub, shul ustiga mas'h tortilur\" deb bayon qilinur."
+ },
+ {
+  "topic": "Jabira",
+  "q": "Jabira jarohat tuzalmasdan ilgari tushub ketsa, mas'h nechuk bo'lur?",
+  "options": [
+   "G'usl qilmoq lozim bo'lur",
+   "Albatta buzulg'on bo'lur",
+   "Tahorat butun ketg'on bo'lur",
+   "Mas'hi buzulmag'on bo'lur"
+  ],
+  "answer": 3,
+  "why": "Kitobda: \"Agar jarohat tuzalib tushsa, mas'hi buzulur... Va agar tuzalmasdan ilgari tushub ketsa, mas'hi buzilmas\" deyilur."
+ },
+ {
+  "topic": "G'usl",
+  "q": "G'usl qilg'on kishi namoz o'qumak uchun yana tahorat qilmog'i kerakmi?",
+  "options": [
+   "Kerak emas, tahoratlik bo'lur",
+   "Albatta yana tahorat qilur",
+   "Faqat oyoqlarini qaytadan yuvur",
+   "Faqat yuzini yuvsa kifoyadur"
+  ],
+  "answer": 0,
+  "why": "Kitobda: \"Tahoratlik bo'lur, chunki g'uslda tahorat bordur. Namoz o'qimak uchun yana tahorat qilmoq kerak emas\" deb aytilur."
+ },
+ {
+  "topic": "G'usl",
+  "q": "G'uslning sunnatlari necha adaddur?",
+  "options": [
+   "Sakkiz adaddur",
+   "Uch adaddur",
+   "O'n adaddur",
+   "O'n uch adaddur"
+  ],
+  "answer": 2,
+  "why": "Kitobda: \"G'uslning sunnatlari nechadur? Javob: O'n adaddur\" deyilur. Uch adad esa g'uslning farzlaridur."
+ },
+ {
+  "topic": "G'usl",
+  "q": "G'uslda erkaklarning soch va soqollarining har bir tolasig'a suv yetkurmak qaysi hukmdadur?",
+  "options": [
+   "Farz hukmidadur",
+   "Sunnat hukmidadur",
+   "Muboh hukmidadur",
+   "Makruh hukmidadur"
+  ],
+  "answer": 0,
+  "why": "Kitobda: \"Erkaklarg'a soch va soqollarining har bir tolasig'a suv yetkurmoq farzdur\" deyilur. Xotunlarg'a esa o'rilgan sochlarining tolalarig'a suv yetkurmak zarur emas."
+ },
+ {
+  "topic": "G'uslning sabablari",
+  "q": "G'uslning sabablari necha adaddur?",
+  "options": [
+   "Ikki adaddur",
+   "Uch adaddur",
+   "Besh adaddur",
+   "Yetti adaddur"
+  ],
+  "answer": 1,
+  "why": "Kitobda: \"G'uslning sabablari uch adaddur: junub bo'lmak; hayz qoni kelib tamom bo'lmak; nifos qoni kelib tamom bo'lmak\" deb sanalur."
+ },
+ {
+  "topic": "Junub",
+  "q": "Junub bo'lg'on kishig'a quyidagi amallarning qaysi biri durust bo'lmas?",
+  "options": [
+   "Duolar o'qumak",
+   "Uzun yo'lda yurmak",
+   "Tahorat qilmak",
+   "Masjidg'a kirmak"
+  ],
+  "answer": 3,
+  "why": "Kitobda: \"Qur'on o'qumak va Qur'on yozmak va din kitoblarini ushlamak va masjidg'a kirmoq durust bo'lmas\" deyilur. Duo o'qumak esa junubg'a durust bo'lur."
+ },
+ {
+  "topic": "Hayz va nifos",
+  "q": "Hayz qoni eng ko'pi necha kecha-kunduz kelur?",
+  "options": [
+   "Yetti kecha-kunduz",
+   "O'n kecha-kunduz",
+   "O'n besh kecha-kunduz",
+   "Yigirma kecha-kunduz"
+  ],
+  "answer": 1,
+  "why": "Kitobda: \"Hayz qoni o'n kecha-kunduzdan aslo o'tmas\" deb aytilur. Andan ortib ketgan qon istihoza qoni hisob qilinur."
+ },
+ {
+  "topic": "Hayz va nifos",
+  "q": "Nifos qonining eng uzun muddati necha kecha-kunduzdur?",
+  "options": [
+   "O'n kecha-kunduzdur",
+   "Yigirma kecha-kunduzdur",
+   "O'ttiz kecha-kunduzdur",
+   "Qirq kecha-kunduzdur"
+  ],
+  "answer": 3,
+  "why": "Kitobda nifos muddati bayon qilinib: \"uzun muddati qirq kecha-kunduzdur\" deyilur. Har xotunning o'zining odati bo'lub, odati necha kecha bo'lsa shuncha kecha o'tgach g'usl qilur."
+ },
+ {
+  "topic": "Hoiz, nufaso, mustahoza",
+  "q": "Istihozalik xotunni qaysi nom birla zikr qilinur?",
+  "options": [
+   "Nufaso deb atalur",
+   "Mustahoza deb atalur",
+   "Junub deb atalur",
+   "Sohibi uzr deb atalur"
+  ],
+  "answer": 1,
+  "why": "Kitobda: \"Istihozalik xotunni nechuk nom ila zikr qilinur? Javob: Mustahoza deyilur\" deb aytilur. Hayzlik xotun hoiz, nifoslik xotun esa nufaso atalur."
+ },
+ {
+  "topic": "Hayz va nifos",
+  "q": "Hoiz va nufaso bo'lg'on xotunlar qolg'on namoz va ro'zalarini na qilurlar?",
+  "options": [
+   "Ikkovini ham qazo qilurlar",
+   "Faqat namozlarini qazo qilurlar",
+   "Faqat ro'zani qazo tutarlar",
+   "Ikkovini ham qazo qilmaslar"
+  ],
+  "answer": 2,
+  "why": "Kitobda: \"namozlarini qazo qilmaslar, ammo ro'zalarining qazosini tutg'aylar\" deb aniq bayon qilinur."
+ },
+ {
+  "topic": "Sohibi uzr",
+  "q": "Sohibi uzr bo'lg'on kishi tahoratni qay tariqa qilur?",
+  "options": [
+   "Har bir raka'at uchun bir tahorat",
+   "Har namoz vaqti uchun bir tahorat",
+   "Kunduzda hammasi bo'lub bir tahorat",
+   "Bir haftada faqat bir marta tahorat"
+  ],
+  "answer": 1,
+  "why": "Kitobda: \"Ul kishig'a har namozning vaqti uchun bir tahorat qilmak kerak bo'lur... ikkinchi namoz vaqti kirg'ondan so'ngra boshqa tahorat qilur\" deyilur."
+ },
+ {
+  "topic": "Sohibi uzr",
+  "q": "Sohibi uzrning tahoratlik vaqtida kelg'on najasi libosig'a tegsa, ul libos nechuk bo'lur?",
+  "options": [
+   "Bir namoz vaqti chiqquncha pokdur",
+   "Darhol najas bo'lg'on hisoblanur",
+   "Kun botquncha pok hisob qilinur",
+   "Butun kun bo'yi najas hisoblanmasdur"
+  ],
+  "answer": 0,
+  "why": "Kitobda: \"Bir namoz vaqti chiqg'uncha najas qilmas, yoki pok hukminda bo'lur\" deyilur. Ul namoz vaqti chiqg'ondan so'ngra najasligi qaytib, libosni yuvmoq lozim bo'lur."
+ },
+ {
+  "topic": "Tayammum",
+  "q": "Tahorat qilmakg'a yo g'usl qilmakg'a suvdan ojiz bo'lg'on kishi namozni nechuk o'qur?",
+  "options": [
+   "Tayammum qilib o'qur",
+   "Namozni butunlay tark qilur",
+   "Tahoratsiz holda o'qur",
+   "Vaqtidan keyin qazo qilur"
+  ],
+  "answer": 0,
+  "why": "Kitobda suvdan ojiz bo'lg'on kishi tayammum qilib namoz o'qur deb bayon qilinmishdur."
+ },
+ {
+  "topic": "Tayammum va istinjo",
+  "q": "Tayammumdan ilgari istinjo qilmak qay holda lozim bo'lur?",
+  "options": [
+   "Har qanday holatda albatta lozim",
+   "Faqat safarda bo'lg'on holda",
+   "Avratida najas bo'lg'on holda",
+   "Hech qachon lozim bo'lmas"
+  ],
+  "answer": 2,
+  "why": "Avratida najas bo'lsa, biror narsa, masalan latta yo kesak birla najasni zoil etg'uncha istinjo qilmak lozimdur."
+ },
+ {
+  "topic": "Tayammum va namoz vaqti",
+  "q": "Tahorat qilmakg'a mashg'ul bo'lsa qoladurg'on qaysi namozlar uchun tayammum qilmak lozim bo'lur?",
+  "options": [
+   "Namozi juma birla namozi peshin",
+   "Namozi janoza birla namozi iyd",
+   "Namozi vitr birla tarovih",
+   "Namozi bomdod birla peshin"
+  ],
+  "answer": 1,
+  "why": "Besh vaqt namozni qazo qilmak, juma o'rniga peshinni o'qumak mumkindur. Ammo janoza va iyd namozini qazo qilib bo'lmas va alarning o'rnini bosadurg'on namoz ham yo'qdur."
+ },
+ {
+  "topic": "Yer jinsi",
+  "q": "Tayammum qilsa bo'ladurg'on yer jinsi nechuk narsalardur?",
+  "options": [
+   "Suvg'a solg'onda eriydurg'on narsalar",
+   "O'tg'a tushg'onda yumshaydurg'on narsalar",
+   "Havoda tez uchub ketadurg'on narsalar",
+   "O'tg'a tushg'onda yonmaydurg'on narsalar"
+  ],
+  "answer": 3,
+  "why": "Yer jinsi odati o'tg'a tushg'onda yonmaydurg'on, erimaydurg'on va yumshoq bo'lmaydurg'on narsalardur; tufroq, chang, qum va tosh shulardandur."
+ },
+ {
+  "topic": "Musofir tayammumi",
+  "q": "Musofir kishi tayammum birla namoz o'qug'ondan so'ngra yukining ichida suv borligi yodig'a kelsa na qilur?",
+  "options": [
+   "Namozini i'oda qilmas",
+   "Kafforat bermagi lozimdur",
+   "Yana tayammum qilib o'qur",
+   "Namozini i'oda qilur"
+  ],
+  "answer": 0,
+  "why": "Kitobda bunday holda o'qug'on namozini i'oda qilmas deb javob berilmishdur."
+ },
+ {
+  "topic": "Namoz shartlari",
+  "q": "Namozning ikkinchi, uchinchi va to'rtinchi shartlari nechuk narsalardur?",
+  "options": [
+   "Niyat, qibla va vaqt to'g'ri bo'lmak",
+   "Badani, libosi va joyi pok bo'lmak",
+   "Tahorat, g'usl va tayammum qilmak",
+   "Avrat, tahorat va niyat qilmak"
+  ],
+  "answer": 1,
+  "why": "Bu uch shart badani va libosi hamda turadurg'on joyi najasdan pok bo'lmakdur."
+ },
+ {
+  "topic": "Najasati g'aliza va xafifa",
+  "q": "Sichqonning siydigi va tezagi libosda va taomda ozroq bo'lg'on holda qaysi hukmdadur?",
+  "options": [
+   "Najasati g'aliza bo'lur",
+   "Najasati xafifa bo'lur",
+   "Butunlay pok bo'lur",
+   "Afv qiling'on bo'lur"
+  ],
+  "answer": 3,
+  "why": "Sichqonning siydigi va tezagi suvda najasati g'alizadur, ammo libosda va taomda ozroq bo'lg'on holda afvdur."
+ },
+ {
+  "topic": "Terilarning pokligi",
+  "q": "Iylanmag'on terilar qay holda pok bo'lur?",
+  "options": [
+   "Suvda uch martaba yuvulg'on holda",
+   "Quyoshda uzoq qurutulg'on holda",
+   "Bismillah birla bo'g'uzlang'on holda",
+   "Tufroqg'a ishqalab tozalang'on holda"
+  ],
+  "answer": 2,
+  "why": "Iylanmag'on teri shariatg'a muvofiq bismillahi birla bo'g'uzlang'on bo'lsa, iylanmasa ham pokdur."
+ },
+ {
+  "topic": "Najasati xafifa miqdori",
+  "q": "Najasati xafifa libosning bir bo'lag'ig'a teksa, na qadari ozg'a hisob qilinur?",
+  "options": [
+   "To'rtdan biridan kamrog'i",
+   "Uchdan biridan kamrog'i",
+   "Yarmidan kamroq bo'lg'on qismi",
+   "Beshdan biridan kamrog'i"
+  ],
+  "answer": 0,
+  "why": "Najasati xafifa libosning qayu bo'lag'ig'a tekkan bo'lsa, o'shal bo'lakning to'rtdan biridan kamroq yerig'a tekkan bo'lsa ozg'a hisob qilinur."
+ },
+ {
+  "topic": "Najas va namoz joyi",
+  "q": "Namat va palosning bir tarafida najas bo'lsa, boshqa tarafida namoz o'qumak qay holda durust bo'lur?",
+  "options": [
+   "Bir gaz qadar uzoq bo'lsa",
+   "Ikki gaz qadar uzoq bo'lsa",
+   "Uch gaz qadar uzoq bo'lsa",
+   "Yarim gaz qadar uzoq bo'lsa"
+  ],
+  "answer": 1,
+  "why": "Najas yetgan yeri namoz o'qiydurg'on yeridan ikki gaz qadar uzoq bo'lsa durust bo'lur, andan kichik bo'lsa durust bo'lmas."
+ },
+ {
+  "topic": "Tathir",
+  "q": "Qo'l birla siqmoq mumkin bo'lmag'on narsalar nechuk pok qilinur?",
+  "options": [
+   "Bir martaba suvg'a solmak birla",
+   "Quyoshda uzoq vaqt qurutmak birla",
+   "Uch martaba solib suvi qochmak birla",
+   "Yerg'a yaxshilab ishqab tozalamak birla"
+  ],
+  "answer": 2,
+  "why": "Bunday narsalar uch martaba suvg'a tamom solib yuvub, uch martaba tommaydurg'on bo'lg'uncha suvi qochmak birla pok bo'lur."
+ },
+ {
+  "topic": "Tathir",
+  "q": "Qilich va pichoqg'a o'xshash ichig'a najas o'tmaydurg'on narsalar nechuk pok qilinur?",
+  "options": [
+   "Uch martaba qaynoq suvda qaynatmak birla",
+   "Bir kecha suvda qoldirmak birla",
+   "Tufroqg'a bir kun ko'mib qo'ymak birla",
+   "Biror narsag'a yaxshilab surtmak birla"
+  ],
+  "answer": 3,
+  "why": "Ichig'a najas o'tmaydurg'on narsalar biror narsag'a yaxshilab surtmak birla pok qilinur, lekin suv birla yuvsa yaxshiroq pok bo'lur."
+ },
+ {
+  "topic": "Maxsini pok qilmoq",
+  "q": "Maxsi va etukg'a tegib qurig'on qattiq najas nechuk pok qilinur?",
+  "options": [
+   "Yerg'a ishqamak birla",
+   "Uch martaba yuvmoq birla",
+   "Quyoshda qurutmak birla",
+   "Sirka birla artmak birla"
+  ],
+  "answer": 0,
+  "why": "Charmdan bo'lg'on narsalarg'a tezakg'a o'xshash qattiq najas tegib qurig'on bo'lsa, yerg'a ishqamak birla pok bo'lur."
+ },
+ {
+  "topic": "Tathir",
+  "q": "Libosning bir yerig'a najas tegib, qaysi yerig'a tekganligi xotirdan chiqsa na qilinur?",
+  "options": [
+   "Butun libosni yuvmog'i lozimdur",
+   "Uch martaba butunlay yuvmog'i kerak",
+   "Gumon birla bir yerni yuvsa bo'lur",
+   "Ul libos hech qachon pok bo'lmas"
+  ],
+  "answer": 2,
+  "why": "Kitobda gumon birla najas yetgan yer ushbu yerdur deb bir yerni yuvsa pok bo'lg'ay deb bayon qilinmishdur."
+ },
+ {
+  "topic": "Quduqni pok qilmoq",
+  "q": "Quduqg'a bir najas tushsa, ul quduqning suvi nechuk pok bo'lur?",
+  "options": [
+   "Yarmidan ko'prog'ini olib tashlamak birla",
+   "Hamma suvini olib tashlamak birla",
+   "Qirq chelak olib tashlamak birla",
+   "O'n chelak olib tashlamak birla"
+  ],
+  "answer": 1,
+  "why": "Quduqda na qadar suv bo'lsa, hammasini olib tashlamak birla pok bo'lur."
+ },
+ {
+  "topic": "Quduqni pok qilmoq",
+  "q": "Quduqg'a odam yo qo'yg'a o'xshash jussasi katta hayvon tushub o'lsa, quduq nechuk pok bo'lur?",
+  "options": [
+   "Qirq chelak olib tashlamak birla",
+   "Yigirma chelak olib tashlamak birla",
+   "O'n chelak olib tashlamak birla",
+   "Jami'i suvini olib tashlamak birla"
+  ],
+  "answer": 3,
+  "why": "Odam va qo'yg'a o'xshash jussasi katta hayvon tushub o'lsa, jami'i suvini olib tashlamak birla pok bo'lur."
+ },
+ {
+  "topic": "Quduqni pok qilmoq",
+  "q": "Quduqg'a tushub o'lg'on hayvonning tushg'on vaqti ma'lum bo'lmasa va u shishg'on bo'lsa, quduq qachondan beri najas hisob qilinur?",
+  "options": [
+   "Bir kecha kunduzdan beri",
+   "Uch kecha kunduzdan beri",
+   "Yetti kecha kunduzdan beri",
+   "Faqat topilg'on vaqtdan beri"
+  ],
+  "answer": 1,
+  "why": "Tushg'on vaqti ma'lum bo'lmasa, hayvon shishg'on bo'lsa quduq uch kecha kunduzdan beri najas bo'lg'onlig'ig'a hisob qilinur, shishmag'on bo'lsa bir kecha kunduzdan beri."
+ },
+ {
+  "topic": "Alojoy odoblari",
+  "q": "Alojoyg'a kirmakda va andan chiqmakda qaysi oyoq avval qo'yilur?",
+  "options": [
+   "Kirmakda chap, chiqmakda o'ng",
+   "Kirmakda o'ng oyoq, chiqmakda chap",
+   "Har ikkisida ham o'ng oyoq",
+   "Har ikkisida ham chap oyoq"
+  ],
+  "answer": 0,
+  "why": "Alojoyg'a kirmakda avval chap oyog'ini qo'yar, chiqmoqda avval o'ng oyog'ini qo'yar."
+ },
+ {
+  "topic": "Istinjo",
+  "q": "Qazoi hojatdan so'ngra najosat chiqadurg'on joyni tosh yo kesak birla surtub pok qilmak qaysi hukmdadur?",
+  "options": [
+   "Farzdur",
+   "Vojibdur",
+   "Sunnatdur",
+   "Mubohdur"
+  ],
+  "answer": 2,
+  "why": "Najosat chiqadurg'on joyni tosh, kesak yo churuk latta surtub pok qilmak sunnatdur, andan so'ngra yuvmoq mustahabdur."
+ },
+ {
+  "topic": "Istinjo",
+  "q": "Istinjoda suv birla yuvmakda necha adad suv quyilur?",
+  "options": [
+   "Uch adad birla ta'yin qiling'on",
+   "Yetti adad birla ta'yin qiling'on",
+   "Faqat bir adad birla kifoyadur",
+   "Ta'yin qiling'on adadi yo'qdur"
+  ],
+  "answer": 3,
+  "why": "Istinjoda suv quymakda bir muqarrar va ta'yin qiling'on adad yo'qdur, emdi pok bo'ldi deb ko'ngul qaror olg'uncha yuvar."
+ },
+ {
+  "topic": "Pok suvlar",
+  "q": "Kitobda tahorat qilmak durust bo'lg'on suvlar sifatida qaysilar sanalmishdur?",
+  "options": [
+   "Chashma, daryo va yomg'ir suvi",
+   "Ayron, sirka va sho'rbo suvi",
+   "Tarvuz va qovunlarning suvi",
+   "Daraxtdan chiqg'on shirin suvlar"
+  ],
+  "answer": 0,
+  "why": "Chashma suvi, ko'l suvi, daryo suvi, quduq suvi, qor va yomg'ir suvlarig'a tahorat qilmak durust bo'lur."
+ },
+ {
+  "topic": "Pok suvlar",
+  "q": "Tarvuz va qovunlarg'a o'xshash narsalarning suvi birla nima qilmak durust bo'lur?",
+  "options": [
+   "Tahorat va g'usl qilmak durustdur",
+   "Libos va badanni yuvmak durustdur",
+   "Faqat tayammum qilmak durustdur",
+   "Hech bir ishg'a ishlatmak durust emas"
+  ],
+  "answer": 1,
+  "why": "Bu suvlar o'zlari pok bo'lsalar ham alarg'a tahorat qilmak durust emas, ammo alar birla libosini va badanini yuvub najasdan pok qilmak durust bo'lur."
+ },
+ {
+  "topic": "Musta'mal suv",
+  "q": "Tahorat qilg'onda a'zodan sachrab pokiza idishg'a jam bo'lg'on suv nechukdur?",
+  "options": [
+   "Najasdur, ishlatmak durust emas",
+   "Pokdur, tahorat qilsa bo'lur",
+   "Najasdur, faqat yuvmakg'a yarar",
+   "Pokdur, ammo tahorat qilinmas"
+  ],
+  "answer": 3,
+  "why": "Yuvulg'on a'zoda najas bo'lmasa ul suv pokdur, lekin pok bo'lsa ham anga tahorat qilmakg'a bo'lmaydur."
+ },
+ {
+  "topic": "Avrat a'zolari",
+  "q": "Xurra, ya'ni ozod xotunning badanidan qaysi joylari avrat emasdur?",
+  "options": [
+   "Yuzi, boshi va ikki qo'lining kaftlari",
+   "Faqat yuzi birla ikki qo'l kaftlari",
+   "Yuzi, qo'l kaftlari va oyoq kaftlari",
+   "Faqat qo'l kaftlari va oyoq kaftlari"
+  ],
+  "answer": 2,
+  "why": "Ozod xotunning ikki qo'lining kaftidan, ikki oyog'ining kaftidan va yuzidan boshqa hamma a'zosi avratdur."
+ },
+ {
+  "topic": "Avrat a'zolari",
+  "q": "Kitobda alohida bir a'zo deb sanalg'on narsalarg'a qaysilar misol qilib keltirilmishdur?",
+  "options": [
+   "Son, zakar va har bir dumba",
+   "Kindik, tizza va bel joylari",
+   "Bosh, bo'yin va yelka joylari",
+   "Ko'krak, qorin va bel joylari"
+  ],
+  "answer": 0,
+  "why": "Son alohida bir a'zodur, zakar alohida bir a'zodur, unsayayni alohida bir a'zodur va har bir dumba alohida bir a'zodur."
+ },
+ {
+  "topic": "Avrat va libos",
+  "q": "Hech qanday libos topmag'on kishi namozni nechuk o'qumagi mustahabdur?",
+  "options": [
+   "Turub qo'llarini ko'tarib o'qumak",
+   "O'lturub avratini berkitib o'qumak",
+   "Namozni butunlay tark qilib qo'ymak",
+   "Vaqti chiqg'ondan so'ngra o'qumak"
+  ],
+  "answer": 1,
+  "why": "Libos topmasa, o'lturub avrat g'alizasini qo'li birla berkitib ishorat birla o'qumak mustahabdur, ammo turub o'qisa ham joizdur."
+ },
+ {
+  "topic": "Namoz shartlari",
+  "q": "Namozning shartlari, ya'ni namoz ichinda bo'lmay tashqarida bo'ladurgan farzlari nechtadur?",
+  "options": [
+   "Olti adaddur",
+   "Yetti adaddur",
+   "Sakkiz adaddur",
+   "To'qquz adaddur"
+  ],
+  "answer": 2,
+  "why": "Kitobda namozning shartlari sakkiz deb sanalur: vuzu', tahorati badan, tahorati sayeb, tahorati makon, satri avrat, duxuli vaqt, istiqboli qibla va niyati qalbi."
+ },
+ {
+  "topic": "Namoz shartlari",
+  "q": "Namozning shartlaridan bo'lmish \"tahorati makon\" nadur?",
+  "options": [
+   "Namoz o'qiydurgan yerning pok bo'lmagi",
+   "Namoz o'quvchining badani pok bo'lmagi",
+   "Namoz o'quvchining libosi pok bo'lmagi",
+   "Namoz o'qiydurgan kishining qiblaga turmagi"
+  ],
+  "answer": 0,
+  "why": "Kitobda aytilur: \"Tahorati makon, ya'ni namoz o'qiydurgan yeri pok bo'lmak\". Badanning pok bo'lmagi tahorati badan, libosning pok bo'lmagi esa tahorati sayeb deyilur."
+ },
+ {
+  "topic": "Namoz ruknlari",
+  "q": "Namozning ruknlari, ya'ni namoz ichindagi farzlari nechtadur?",
+  "options": [
+   "Besh adaddur",
+   "Olti adaddur",
+   "O'n ikki adaddur",
+   "Sakkiz adaddur"
+  ],
+  "answer": 3,
+  "why": "Ruknlar sakkizdur: takbiri taxrima, qiyom, qiroat, ruku', sajda, qu'ud, tartib va xuruji bife'l."
+ },
+ {
+  "topic": "Namoz ruknlari",
+  "q": "Namozning rukni bo'lmish qiroatda qiyomda kamida qancha Qur'on o'qilur?",
+  "options": [
+   "Bir oyat miqdorincha",
+   "Uch oyat miqdorincha",
+   "Ikki oyat miqdorincha",
+   "Yetti oyat miqdorincha"
+  ],
+  "answer": 1,
+  "why": "Kitobda: \"Qiroat, qiyomda uch oyat miqdorincha Qur'on o'qumak\" deb bayon qilinmishdur."
+ },
+ {
+  "topic": "Namoz vojiblari",
+  "q": "Namozning mashhur vojiblari nechtadur?",
+  "options": [
+   "O'n besh adaddur",
+   "O'n uch adaddur",
+   "O'n yetti adaddur",
+   "Yigirma adaddur"
+  ],
+  "answer": 0,
+  "why": "Kitobda mashhur vojiblar o'n besh qilib sanalur: qiroati fotiha, zam sura, tuma'nina, qavma, jalsa, qa'dai ula, tashahhud, salom, muvolot, jahr, ixfo, insot, takbiroti iydayni, qunut va sajdai sahv."
+ },
+ {
+  "topic": "Namoz vojiblari",
+  "q": "Namozning vojiblaridan bo'lmish \"tuma'nina\" nadur?",
+  "options": [
+   "Ruku'dan qaytgan holda qaddini to'g'ri qilib bir oz turmak",
+   "Ikki sajdaning orasinda bir oz to'xtab o'lturmak",
+   "Ruku' va sujudda bir tasbeh aytur miqdorincha turmak",
+   "Namozdan salom lafzi birla ixtiyor ila chiqmak"
+  ],
+  "answer": 2,
+  "why": "Kitobda: \"Tuma'nina, ya'ni ruku' va sujudda bir tasbeh aytur miqdorincha zamon turmak\". Ruku'dan qaytib qaddini to'g'rilamak qavma, ikki sajda orasida turmak esa jalsa deyilur."
+ },
+ {
+  "topic": "Namoz vojiblari",
+  "q": "Namozning vojiblaridan bo'lmish \"jahr\" qaysi namozlarning avvalgi ikki raka'atida bo'lur?",
+  "options": [
+   "Peshin, asr va xufton namozlarida",
+   "Bomdod, peshin va shom namozlarida",
+   "Shom, xufton va vitr namozlarida",
+   "Bomdod, shom va xufton namozlarida"
+  ],
+  "answer": 3,
+  "why": "Kitobda: \"Jahr, ya'ni namozi bomdod, namozi shom va namozi xuftonlarning avvalgi ikki raka'atlarida imom ovozini chiqarub qiroat qilur\"."
+ },
+ {
+  "topic": "Namoz sunnatlari",
+  "q": "Namozning mashhur sunnatlari nechtadur?",
+  "options": [
+   "Yigirma uchdur",
+   "Yigirma beshdur",
+   "Yigirma yettidur",
+   "O'ttiz birdur"
+  ],
+  "answer": 1,
+  "why": "Kitobda mashhur sunnatlar yigirma besh qilib sanalur, alarning avvali jamoat, azon va iqomatdur."
+ },
+ {
+  "topic": "Namoz sunnatlari",
+  "q": "Ruku'dan qaytgan holda \"rabbano lakal-hamd\" demak kimlarga sunnatdur?",
+  "options": [
+   "Faqat imom bo'lgan kishilarga",
+   "Faqat masbuq bo'lgan kishiga",
+   "Imom va muazzin bo'lgan kishiga",
+   "Yolg'iz o'quvchi va muqtadiga"
+  ],
+  "answer": 3,
+  "why": "Kitobda: \"Taxmid, ya'ni yolg'iz namoz o'qiguvchi va ham iqtido qilib namoz o'qiguvchi rabbano lakal-hamd demak\". Imom esa samiallohu liman hamida deyur."
+ },
+ {
+  "topic": "Namoz sunnatlari",
+  "q": "Sajdaga borgan holda yerga avval nimani qo'ymak sunnatdur?",
+  "options": [
+   "Ikki tizzani ikki qo'ldan ilgari",
+   "Ikki qo'lni ikki tizzadan ham ilgari",
+   "Peshonani ikki qo'ldan ilgari",
+   "Burunni ikki tizzadan ilgari"
+  ],
+  "answer": 0,
+  "why": "Kitobda: \"Vaz'ul rakabatayni qablal yadayni, ya'ni sajdaga borgan holda ikki tizzani ikki qo'ldan ilgari yerga qo'ymak\"."
+ },
+ {
+  "topic": "Namoz mustahablari",
+  "q": "Namozning mashhur mustahablari nechtadur?",
+  "options": [
+   "O'n besh adaddur",
+   "Yigirma adaddur",
+   "Yigirma besh adaddur",
+   "O'n sakkiz adaddur"
+  ],
+  "answer": 1,
+  "why": "Kitobda mustahablar bayonida savolga \"Yigirmadur\" deb javob berilmishdur."
+ },
+ {
+  "topic": "Namoz mustahablari",
+  "q": "Ruku' va sajdada tasbehlarni qanday aytmak mustahabdur?",
+  "options": [
+   "Toq aytib, uchdan kam aytmak",
+   "Juft aytib, beshdan kam aytmak",
+   "Toq aytib, uchdan ziyoda aytmak",
+   "Juft aytib, o'ndan ziyoda aytmak"
+  ],
+  "answer": 2,
+  "why": "Kitobda: \"Ruku'da va sajdada tasbehlarni toq aytib, uchdan ziyoda aytmak\" mustahablar qatorida keltirilmishdur."
+ },
+ {
+  "topic": "Namoz mustahablari",
+  "q": "Ruku'da bo'lgan holda ko'z bilan qayerga qarab turmak mustahabdur?",
+  "options": [
+   "Sajda qiladurgan joyiga",
+   "Ikki oyoq boshlariga",
+   "O'zining burni ustiga",
+   "O'zining oldi tarafiga"
+  ],
+  "answer": 1,
+  "why": "Kitobda nazar joylari shunday bayon qilinur: qiyomda sajda qiladurgan joyiga, ruku'da oyoq boshlariga, sajdada burniga, qa'dada o'z oldiga qarab turmak."
+ },
+ {
+  "topic": "Namozning haromlari",
+  "q": "Namoz ichinda harom bo'lgan amallar nechtadur?",
+  "options": [
+   "To'qqizdur",
+   "O'n birdur",
+   "O'n to'rtdur",
+   "O'n ikkidur"
+  ],
+  "answer": 3,
+  "why": "Kitobda \"Namozning haromlari nechadur?\" degan savolga \"O'n ikkidur\" deb javob berilmishdur."
+ },
+ {
+  "topic": "Namozning haromlari",
+  "q": "Namoz ichinda \"omiyn\"ni ovoz chiqarib aytmak qaysi hukmdadur?",
+  "options": [
+   "Haromdur",
+   "Vojibdur",
+   "Sunnatdur",
+   "Mustahabdur"
+  ],
+  "answer": 0,
+  "why": "Namozning haromlari qatorida \"Bismillahini jahr aytmak\" birla birga \"Omiynni jahr aytmak\" ham sanalmishdur."
+ },
+ {
+  "topic": "Namozning makruhlari",
+  "q": "Namozning mashhur makruhlari nechtadur?",
+  "options": [
+   "Qirq birdur",
+   "Ellik birdur",
+   "Oltmish birdur",
+   "Yetmish birdur"
+  ],
+  "answer": 2,
+  "why": "Kitobda \"Namozning mashhur makruhlari nechadur?\" degan savolga \"Oltmish birdur\" deb javob berilmishdur."
+ },
+ {
+  "topic": "Namozning makruhlari",
+  "q": "Namoz o'qiguvchining yonida hayvon surati bo'lmagi makruhdur; qaysi holda esa zarari yo'qdur?",
+  "options": [
+   "Surat o'qiguvchining yon tarafida bo'lsa",
+   "Surat joynamozning ustida bo'lsa",
+   "Surat o'qiguvchining orqasida bo'lsa",
+   "Surat ustunning to'g'risida bo'lsa"
+  ],
+  "answer": 2,
+  "why": "Kitobda: libosida va yo joynamozida va yo yonida va yo ustunda hayvon surati bo'lmak makruhdur, \"ammo orqasida va yo oyoq ostida va yo pashshadek kichik bo'lsa va yo boshi yo'q bo'lsa zarari yo'qdir\"."
+ },
+ {
+  "topic": "Namozning mufsidlari",
+  "q": "Kitobda sanalganicha necha xil amal namozni buzadur?",
+  "options": [
+   "Yigirma ikkidur",
+   "O'n sakkizdur",
+   "Yigirma birdur",
+   "Yigirma beshdur"
+  ],
+  "answer": 0,
+  "why": "Mufsidlar bayonida \"ushbu yigirma ikki qayu amallar namozni buzadur\" deb kalom, taslim, raddi salom kabilar sanalmishdur."
+ },
+ {
+  "topic": "Namozning mufsidlari",
+  "q": "Namozni buzuvchi mufsidlardan \"zaxq\" nadur?",
+  "options": [
+   "Ovoz chiqarib yig'lamak",
+   "Ovoz chiqarib so'zlamak",
+   "Ovoz chiqarib duo qilmak",
+   "Ovoz chiqarib kulmak"
+  ],
+  "answer": 3,
+  "why": "Kitobda: \"Zaxq, ya'ni ovoz chiqarib kulmak\". Dunyo ishi uchun ovoz chiqarib yig'lamak esa bako deb atalur."
+ },
+ {
+  "topic": "Namozning mufsidlari",
+  "q": "Namozni buzuvchi mufsidlardan \"tulu'i shams\" nadur?",
+  "options": [
+   "Asr namozida oftob sarg'ayib botmak",
+   "Bomdod namozida oftob chiqmak",
+   "Shom namozida oftob ko'rinmak",
+   "Xufton namozida shafaq ketmak"
+  ],
+  "answer": 1,
+  "why": "Kitobda: \"Tulu'i shams, ya'ni bomdod namozini o'qub turgan holda oftob chiqmak\"."
+ },
+ {
+  "topic": "Namozda uzr holatlari",
+  "q": "Namoz o'qib turgan holda bir kishining burni qonab, tahorati ixtiyorsiz buzilsa na qilur?",
+  "options": [
+   "Namozni buzmasdan davom ettirur",
+   "Namozni tark qilib keyin qazoga qoldirur",
+   "Boshqa kishini imom qilib qo'yur",
+   "Tahorat qilib namozni qaytib o'qur"
+  ],
+  "answer": 3,
+  "why": "Kitobda: \"Ushbu holatlardan biri sodir bo'lsa, avvalo namozni buzib, tahorat qilib qaytib o'qimoq lozim\". Tahorat qilib avvaldan boshlab tamom qilmoq ham joizdur."
+ },
+ {
+  "topic": "Namozda uzr holatlari",
+  "q": "Jamoat namozida imomning tahorati buzilsa, imom na qilur?",
+  "options": [
+   "Namozni buzmay o'z holicha oxirigacha o'qib tamom qilur",
+   "Orqasidagi bir kishiga imom bo'lmakni ishora qilur",
+   "Jamoatni tarqatib namozni boshqattan boshlar",
+   "Muazzinni chaqirib salom bermakka buyurur"
+  ],
+  "answer": 1,
+  "why": "Kitobda: imom orqasidagi bir kishining imom bo'lmakka ishora qilur, o'rniga o'tgan kishi imomning tahorati buzilgan joydan boshlab namozni tamom qilur."
+ },
+ {
+  "topic": "Otda namoz o'qimak",
+  "q": "Farz namozini otga mingan holda o'qimak qaysi holda durust bo'lur?",
+  "options": [
+   "Safarga chiqqan har bir holda",
+   "Yomg'ir yoqqan har bir holda",
+   "Dushmandan xavf qilgan holda",
+   "Vaqti tor bo'lib qolgan holda"
+  ],
+  "answer": 2,
+  "why": "Kitobda: \"Zarur bo'lmagan holda durust bo'lmas, ammo dushmandan va yo zarar yetkizguvchi hayvondan xavf qilgan holda durust bo'lur\"."
+ },
+ {
+  "topic": "Zaif kishining namozi",
+  "q": "Chalqancha yotib boshi birla ishora qilib namoz o'qimakka ham quvvati yetmagan kishi na qilur?",
+  "options": [
+   "Ma'zurdur, sihhat topganda qazosini o'qur",
+   "Boshqa kishini o'z o'rniga namozga qo'yur",
+   "Ko'zi birla ishora qilib namozni o'qib turur",
+   "Har bir namoz uchun fidya berib yuborur"
+  ],
+  "answer": 0,
+  "why": "Kitobda: \"Ul vaqtda ma'zurdur, sihhat topgan vaqtda qazosini o'qimak niyati birla qoldurur\"."
+ },
+ {
+  "topic": "Zaif kishining namozi",
+  "q": "Farz namozini uzrsiz o'lturib o'qimak qay yerda durust bo'lur?",
+  "options": [
+   "Suvda bog'lab qo'yilgan kema ichinda",
+   "Suvda yurib ketib turgan kemada",
+   "Uzoq safarga chiqqan ot ustida",
+   "Masjid ichinda va uy ichinda"
+  ],
+  "answer": 1,
+  "why": "Kitobda: \"Suvda yurib ketib turgan kemada durust bo'lur va andan boshqa yerda durust bo'lmas, suvda bog'lab qo'yilgan kemada ham uzrsiz o'tirib o'qimak durust emas\"."
+ },
+ {
+  "topic": "Zaif kishining namozi",
+  "q": "Bexush bo'lib yotib qolgan kishi qancha muddat hushsiz bo'lsa, o'qimay qolgan namozlarini qazo qilur?",
+  "options": [
+   "Uch kecha kunduzgacha bo'lsa",
+   "Yetti kecha kunduzgacha bo'lsa",
+   "Bir oy kecha kunduzgacha bo'lsa",
+   "Bir kecha kunduzgacha bo'lsa"
+  ],
+  "answer": 3,
+  "why": "Kitobda: \"Bir kecha kunduz, ya'ni yigirma to'rt soatcha hushsiz bo'lib yotib qolgan bo'lsa, o'qimay qolgan namozlarining har birini qazo qilur. Agar bir kecha kunduzdan ziyod bexush yotgan bo'lsa hech birini qazo qilmas\"."
+ },
+ {
+  "topic": "Jamoat namozi",
+  "q": "Jamoat bo'lmagi uchun imomdan boshqa kamida necha kishi bo'lmagi kerak?",
+  "options": [
+   "Bir kishi bo'lsa kifoya qilur",
+   "Ikki kishi bo'lsa kifoya qilur",
+   "Uch kishi bo'lsa kifoya qilur",
+   "Qirq kishi bo'lsa kifoya qilur"
+  ],
+  "answer": 0,
+  "why": "Kitobda: \"Imomdan boshqa bir kishi bo'lsa jamoat bo'lur, lekin jamoat na qadar ko'p bo'lsa savobi ham shul qadar ko'p bo'lur\"."
+ },
+ {
+  "topic": "Jamoat namozi",
+  "q": "Muqtadi imomga iqtido qilgan holda qiyomda quyidagilardan qaysi birini o'qumas?",
+  "options": [
+   "Takbiri taxrimani",
+   "Sanoni va takbirni",
+   "A'uzu va zam surani",
+   "Rabbano lakal-hamdni"
+  ],
+  "answer": 2,
+  "why": "Kitobda: muqtadi \"takbiri tahrimadan so'ngra sanoni o'qurlar, A'uzu billahi, Bismillahi va zam suralarini o'qumas, balki sukut qilgay\"."
+ },
+ {
+  "topic": "Jamoatda saf tartibi",
+  "q": "Bolig' bo'lgan katta kishilar birla yosh bolalar bir imomga iqtido qilsalar, bolalar qayda tururlar?",
+  "options": [
+   "Katta kishilardan orqada boshqa safda",
+   "Imomning o'ng tarafida yakka alohida safda",
+   "Katta kishilar birla bir xil safda",
+   "Xotunlardan ham keyingi oxirgi safda"
+  ],
+  "answer": 0,
+  "why": "Kitobda: \"Yosh bolalar ulug' kishilar safida turmaslar, balki o'zlari orqada boshqa saf bo'lib tururlar\". Xotunlar esa bolalardan ham keyin tururlar."
+ },
+ {
+  "topic": "Jamoatda saf tartibi",
+  "q": "Xotunlarning erkak kishiga iqtido qilib namoz o'qimaklari durust bo'lmagi uchun na shartdur?",
+  "options": [
+   "Xotunlarning erkaklar safida barobar bo'lib turmagi",
+   "Imomning namozdan avvalroq salom berib turmagi",
+   "Imomning xotunlarga imom bo'lmakni niyat qilmagi",
+   "Xotunlarning imom birla birga takbir aytmagi"
+  ],
+  "answer": 2,
+  "why": "Kitobda: \"Durust bo'lur, lekin imomning xotunlarga imom bo'lmakni qabul qilmagi va niyat qilmagi shartdur\". Niyat qilmasa alarning namozi durust bo'lmas."
+ },
+ {
+  "topic": "Imomlik",
+  "q": "Jamoat birla namoz o'qimoqchi bo'lsalar, avvalo qaysi kishining imom bo'lmagi a'lodur?",
+  "options": [
+   "Qaysisi kuchliroq bo'lsa o'sha",
+   "Qaysisi yoshroq bo'lsa o'sha",
+   "Qaysisi boyroq bo'lsa o'sha",
+   "Qaysisi olimroq bo'lsa o'sha"
+  ],
+  "answer": 3,
+  "why": "Kitobda: \"Qaysisi olimroq bo'lsa o'shal imom bo'lur. Agar ilmda barobar bo'lsalar, qaysisining qiroati yaxshiroq bo'lsa o'shal imom bo'lur\"."
+ },
+ {
+  "topic": "Imomlik",
+  "q": "Fosiq, ko'r va e'tiqodi buzuq kishilarga iqtido qilib o'qilgan namoz nechuk bo'lur?",
+  "options": [
+   "Aslo durust bo'lmagay",
+   "Durust, lekin makruhdur",
+   "Durust va sunnatdur",
+   "Qayta o'qimak lozim bo'lur"
+  ],
+  "answer": 1,
+  "why": "Kitobda ilmsiz, fosiq, ko'r va e'tiqodi buzuq kishilarning imom bo'lmagi makruh deyilib, alarga iqtido qilib o'qilgan namoz haqida \"Durust bo'lur, lekin makruhdur\" deb javob berilmishdur."
+ },
+ {
+  "topic": "Mudrik va masbuq",
+  "q": "Bir kishi to'rt raka'atlik namozning oxirgi to'rtinchi raka'atida imomga yetishsa, imomdan so'ngra necha raka'at qazo qilur?",
+  "options": [
+   "Bir raka'at qazo qilur",
+   "Ikki raka'at qazo qilur",
+   "Uch raka'at qazo qilur",
+   "To'rt raka'at qazo qilur"
+  ],
+  "answer": 2,
+  "why": "Kitobda: \"Uch raka'at qazo qilur, ushbu tariqa o'shal qolgan uch raka'at namozdan bir raka'at o'qib qa'daga o'lturub tashahhud o'qur, keyin yana qiyomga turub ikki raka'atni o'qib tamom qilur\"."
+ },
+ {
+  "topic": "Mudrik va masbuq",
+  "q": "Masbuq bo'lgan kishi imom oxirgi qa'dada o'lturganda na qilur?",
+  "options": [
+   "Tashahhuddan so'ng sukut qilib imomni kutur",
+   "Tashahhud o'qib salavot va duoni ham o'qur",
+   "Turub qolgan raka'atini darhol o'qib boshlar",
+   "Imom birla barobar salom berib namozdan chiqar"
+  ],
+  "answer": 0,
+  "why": "Kitobda: ul kishi ham o'lturur, ammo salavot va duoni o'qumas, \"balki tashahhuddan so'ngra sukut qilib imom salom berguncha qarab turur\", so'ngra turub qolgan raka'atini o'qur."
+ },
+ {
+  "topic": "Masjid odoblari",
+  "q": "Masjidga kirganda qaysi namozni o'qimak lozimdur?",
+  "options": [
+   "Uch raka'at bo'lgan namozi vitr sunnati",
+   "To'rt raka'at namozi tarovih sunnati",
+   "Ikki raka'at namozi janoza sunnati",
+   "Ikki raka'at tahiyatul masjid namozi"
+  ],
+  "answer": 3,
+  "why": "Kitobda: \"Masjidga kirganda sunnat namozni tahiyatul masjid nomlik ikki raka'at namozni o'qimak lozimdur\"."
+ },
+ {
+  "topic": "Jamoatga kech qolmak",
+  "q": "Bir kishi peshin namozining to'rt raka'at sunnatiga shuru' qilganda muazzin iqomat aytib, imom farzga shuru' qilsa, ul kishi na qilur?",
+  "options": [
+   "To'rt raka'atni tamom qilib andin so'ng iqtido qilur",
+   "Sunnatni ikki raka'at qilib salom berib iqtido qilur",
+   "Sunnatni butunlay tark qilib darhol imomga iqtido qilur",
+   "Farz tamom bo'lguncha sunnatni sekin o'qib turur"
+  ],
+  "answer": 1,
+  "why": "Kitobda: \"Shuru' qilgan namozini ikki raka'at qilib salom berib naflga qoldirib tezlik ila imomga iqtido qilur\", farzdan so'ngra to'rt raka'at sunnatni qazo qilur."
+ },
+ {
+  "topic": "Qazo namozi",
+  "q": "Qazo namozini o'qib turgan kishi vaqti kirgan namozning vaqti chiqib ketmakidan xavf qilsa, avval qaysi namozni o'qur?",
+  "options": [
+   "Avval vaqti kelgan namozni o'qur",
+   "Avval qazo bo'lgan namozni o'qur",
+   "Avval namozi vitrni qazo qilur",
+   "Ikkisini birga niyat qilib o'qur"
+  ],
+  "answer": 0,
+  "why": "Kitobda shunday bayon qilinur: avval vaqti kelg'on namozni o'qur, qazo namozini andan so'ngra o'qur."
+ },
+ {
+  "topic": "Qazo namozi",
+  "q": "Vaqti kirgan namozni o'qib tamom qilgandan so'ngra qazo qilgan namozi esiga tushsa, o'qilgan namozi qanday bo'lur?",
+  "options": [
+   "Buzulur, albatta boshqattan o'qimoq lozim",
+   "Durust bo'lur, boshqattan o'qimoq lozim emas",
+   "Nafl bo'lur, farzni albatta boshqattan o'qimoq lozim",
+   "Durust bo'lmas, sajdai sahv qilmoq lozim"
+  ],
+  "answer": 1,
+  "why": "Kitobda: durust bo'lur, boshqattan o'qimoq lozim emas, deb aytilmishdur."
+ },
+ {
+  "topic": "Qazo namoz tartibi",
+  "q": "Bir kishining besh vaqt namozi qazo bo'lsa, ularni qaysi tartibda qazo qilur?",
+  "options": [
+   "Xuftondan boshlab bomdodgacha teskari tartib ila",
+   "Qaysi biri esiga tushsa, o'shal namozdan boshlab",
+   "Bomdoddan boshlab xuftongacha o'z tartibi ila",
+   "Avval farzlarini, so'ngra sunnatlarini qilib"
+  ],
+  "answer": 2,
+  "why": "Namozi bomdotdan boshlab, namozi xuftongacha o'z tartiblarincha qazo qilur."
+ },
+ {
+  "topic": "Sajdai sahv",
+  "q": "Namozda unutib biror farzni qoldirgan kishining namozi qanday bo'lur?",
+  "options": [
+   "Namozi durust bo'lur",
+   "Faqat makruh bo'lur",
+   "Sajdai sahv vojib bo'lur",
+   "Namozi durust bo'lmas"
+  ],
+  "answer": 3,
+  "why": "Namozda unutib biror farzni qoldirsa, namozi durust bo'lmas. Vojib qoldirilsa esa namoz buzulmas, faqat sajda qilmak vojib bo'lur."
+ },
+ {
+  "topic": "Sajdai sahv hukmi",
+  "q": "Bir kishi namozda biror vojibni qasddan, o'z ixtiyori ila tark qilsa, unga sajdai sahv vojib bo'lurmu?",
+  "options": [
+   "Vojib bo'lur, ammo gunohkor bo'lmas",
+   "Vojib bo'lmas, lekin gunohkor bo'lur",
+   "Vojib bo'lur va o'zi ham gunohkor bo'lur",
+   "Vojib bo'lmas, gunohkor ham bo'lmas"
+  ],
+  "answer": 1,
+  "why": "Vojibni qasddan ixtiyori ila tark qilsa sajdai sahv vojib bo'lmas, lekin vojibni tark qilmog'i uchun gunohkor bo'lur."
+ },
+ {
+  "topic": "Sajdai sahv sabablari",
+  "q": "Quyidagilardan qaysi biri sajdai sahvni vojib qiluvchi ishlardan EMAS?",
+  "options": [
+   "Namozi vitrda duoi qunutni o'qimaslik",
+   "Qiroatdan oldin ruku'ga borib qolmak",
+   "Namozda biror sunnatni tark qilmak",
+   "Bir namozda uch martaba sajda qilmak"
+  ],
+  "answer": 2,
+  "why": "Namozda sunnat va yo mustahablardan birini tark qilsa sajdai sahv vojib bo'lmas. Ammo qunutni o'qimaslik, qiroatdan oldin ruku' qilmak va uch martaba sajda qilmak sajdai sahvni vojib qilur."
+ },
+ {
+  "topic": "Sajdai sahv hukmi",
+  "q": "Muqtadi imom orqasida o'zi biror vojibni tark qilsa, unga sajdai sahv vojib bo'lurmu?",
+  "options": [
+   "Vojib bo'lur, o'zi sajda qilur",
+   "Vojib bo'lur, imom ham sajda qilur",
+   "Vojib bo'lmas, imom sajda qilur",
+   "Vojib bo'lmas, o'zi sajda qilmas"
+  ],
+  "answer": 3,
+  "why": "Muqtadi o'tirib biror vojibni tark qilsa, imomga ham muqtadiga ham vojib bo'lmas; imom sajda qilmagan holda muqtadi tanho o'zi sajdai sahv qilmas."
+ },
+ {
+  "topic": "Namozda unutmak",
+  "q": "Uch yo to'rt raka'atlik namozda unutib salom berib qo'ygan, ammo namozni buzuvchi hech bir ish qilmagan kishi na qilur?",
+  "options": [
+   "Qolgan raka'atni o'qib, sajdai sahv qilur",
+   "Namozini boshqattan o'qib, sajda qilmas",
+   "Namozini nafl hisoblab, farzni qaytarur",
+   "Salom bergan holicha namozini tugallab qo'yur"
+  ],
+  "answer": 0,
+  "why": "Salom berg'ondan so'ngra namozni buzadurg'on biron ish qilmag'on bo'lsa, tezlik ila qolg'on raka'atni o'qib namozni tamom qilur, lekin namoz oxirida sajdai sahv qilur."
+ },
+ {
+  "topic": "Namozda unutmak",
+  "q": "Namozda necha raka'at o'qiganini butunlay unutgan va bu unutmoq umrida birinchi marta bo'lgan kishi na qilur?",
+  "options": [
+   "Ko'nglidagi g'olib gumon birla o'qur",
+   "Eng ozini olib, sajdai sahv qilur",
+   "Namozdan chiqib, boshqattan o'qur",
+   "Eng ko'pini olib, namozni tamom qilur"
+  ],
+  "answer": 2,
+  "why": "Agar unutmoq umri ichinda avvalgi unutmog'i bo'lsa, o'qib turg'on namozidan chiqib namozni boshqattan o'qur."
+ },
+ {
+  "topic": "Namozda unutmak",
+  "q": "Oxirgi qa'dada o'lturmay qiyomga turib ketgan va o'shal raka'atning sajdasini ham qilib qo'ygan kishining namozi na bo'lur?",
+  "options": [
+   "Farzligicha qolib, tamom durust hisob topar",
+   "Butunlay buzulib, botil hisob topar",
+   "Vojiblikka o'tib, qazoga hisob topar",
+   "Farzlikdan chiqib, naflga hisob topar"
+  ],
+  "answer": 3,
+  "why": "Agar sahv qilg'on raka'atning sajdasini qilsa, namozi farzlikdan chiqib naflga hisob topar."
+ },
+ {
+  "topic": "Sajdai tilovat",
+  "q": "Bir oyati sajdani ikki xil o'lturishda ikki marotaba eshitgan kishiga necha marotaba sajda qilmoq vojib bo'lur?",
+  "options": [
+   "Ikki marotaba sajda qilmoq vojib bo'lur",
+   "Bir marotaba sajda qilmoq vojib bo'lur",
+   "Sajda qilmoq anga aslo vojib bo'lmas",
+   "To'rt marotaba sajda qilmoq vojib bo'lur"
+  ],
+  "answer": 0,
+  "why": "Eshitmak ham o'qimoqqa o'xshashdur; ikki marotaba o'lturishda eshitsa, ikki marotaba sajda qilmoq vojib bo'lur."
+ },
+ {
+  "topic": "Sajdai tilovat",
+  "q": "Qur'on o'qiganda oyati sajdaning faqat o'zginasini o'qimoq qaysi hukmdadur?",
+  "options": [
+   "Durust bo'lur, sunnatdur",
+   "Durust bo'lmas, makruhdur",
+   "Durust bo'lur, mustahabdur",
+   "Durust bo'lmas, haromdur"
+  ],
+  "answer": 1,
+  "why": "Oyati sajdani faqat o'zginasini o'qimoq durust bo'lmas, makruhdur; boshqa bir, ikki oyatini qo'shib o'qisa makruh emas."
+ },
+ {
+  "topic": "Sajdai tilovat namozda",
+  "q": "Namoz ichida oyati sajdani o'qib, tafakkur qilmasdan darhol ruku'ga borgan kishi na qilur?",
+  "options": [
+   "Yana bir sajda qilmog'i lozim bo'lur",
+   "Namoz oxirida sajda qilib o'tar",
+   "Namozini boshqattan o'qimog'i lozim",
+   "Shul ruku' sajda o'rniga o'tar"
+  ],
+  "answer": 3,
+  "why": "Agar sajdani o'qib tafakkur qilmasdan ruku'g'a borsa, shul ruku' sajda o'rniga o'tar, boshqa sajda qilmoq lozim emas."
+ },
+ {
+  "topic": "Musofir ta'rifi",
+  "q": "Kitobga ko'ra musofir qanday kishidur?",
+  "options": [
+   "Uch kunlik yo'lga niyat qilib chiqqan kishidur",
+   "O'z shahrida turib, hech safar qilmagan kishidur",
+   "Bir kunlik yo'lga otlanib chiqqan kishidur",
+   "Boshqa shaharda o'n besh kun turgan kishidur"
+  ],
+  "answer": 0,
+  "why": "Musofir - o'rta yurish ila uch kunda yetarlik biron shahar yo qishloqqa bormoqni niyat qilib yo'lga chiqqan kishidur."
+ },
+ {
+  "topic": "Musofirlik hukmi",
+  "q": "Avvaldan niyat qilmay bir yerga borib, biror ish sababli o'n besh kundan ziyoda turib qolgan kishi qanday hisoblanur?",
+  "options": [
+   "Darhol muqim hukmiga o'tgan bo'lur",
+   "Hamon musofirligi boqiy qolgan bo'lur",
+   "O'n besh kun to'lgach muqim bo'lgan bo'lur",
+   "Yarim muqim, yarim musofir bo'lgan bo'lur"
+  ],
+  "answer": 1,
+  "why": "Avvaldan o'n besh kun turmakg'a niyat qilmay, biror ish sabablik o'n besh kun qadar va yo ziyodaroq turub qolsa, hamon musofirligi boqiydur."
+ },
+ {
+  "topic": "Musofir namozi",
+  "q": "Musofir kishi namozi shom va namozi vitrni qisqa qilib ikki raka'at o'qurmi?",
+  "options": [
+   "Ha, uch raka'atlik namozni qisqa qilur",
+   "Yo'q, balki bir raka'at qilib o'qur",
+   "Yo'q, uch raka'atlik namozni qisqartmas",
+   "Ha, ammo faqat juda uzoq safar yo'lida qilur"
+  ],
+  "answer": 2,
+  "why": "Musofir uch raka'atlik namozlarni qisqa qilmas; faqat to'rt raka'atlik farz namozlarni qasr qilib ikki raka'at o'qur."
+ },
+ {
+  "topic": "Musofir imomligi",
+  "q": "To'rt raka'atlik namozda musofir imom bo'lsa, unga iqtido qilgan muqim muqtadilar na qilurlar?",
+  "options": [
+   "Imom birla ikki raka'atda salom berurlar",
+   "Imomdan burun turib, to'rt raka'at o'qurlar",
+   "Imom salom bergach, namozni tark qilurlar",
+   "Imom salom bergach, ikki raka'at o'qurlar"
+  ],
+  "answer": 3,
+  "why": "Musofir ikki raka'at o'qub salom berur; musofir salom berg'on holda muqimlar qiyomg'a turub, qolg'on ikki raka'atni o'qub namozlarini tamom qilurlar."
+ },
+ {
+  "topic": "Musofir qazo namozi",
+  "q": "Safarda bo'lgan zamonda to'rt raka'atlik namozi qazoga qolgan kishi o'z shahriga qaytib kelgach, uni necha raka'at qilib qazo qilur?",
+  "options": [
+   "Muqimlik tariqincha to'liq to'rt raka'at qilib",
+   "Safardagi tariqincha ikki raka'at qilib",
+   "Ehtiyot yuzasidan oltita raka'at qilib",
+   "Uch raka'at qilib, vitrga qo'shgan holda"
+  ],
+  "answer": 1,
+  "why": "Safarda qazog'a qolg'on namozni safarda bo'lg'on tariqincha ikki raka'at qilib qazo qilur."
+ },
+ {
+  "topic": "Namozi juma",
+  "q": "Namozi juma nechuk namozdur?",
+  "options": [
+   "Juma kuni asr o'rniga o'qiladurgan namozdur",
+   "Juma kuni ziyoda qilib o'qiladurgan namozdur",
+   "Juma kuni peshin o'rniga o'qiladurgan namozdur",
+   "Juma kuni namozi bomdod o'rniga o'qiladurgan namozdur"
+  ],
+  "answer": 2,
+  "why": "Namozi juma - juma kuni namozi peshinning o'rniga o'qiladurg'on namozdur, vaqti ham peshin vaqtidur."
+ },
+ {
+  "topic": "Juma jamoati",
+  "q": "Namozi juma ado bo'lmog'i uchun imomdan boshqa kam bo'lganda necha kishi jamoat bo'lmog'i lozim?",
+  "options": [
+   "Loaqal ikki kishi bo'lmog'i lozim",
+   "Loaqal qirq kishi bo'lmog'i lozim",
+   "Loaqal o'n kishi bo'lmog'i lozim",
+   "Loaqal uch kishi bo'lmog'i lozim"
+  ],
+  "answer": 3,
+  "why": "Jamoat bo'lmak uchun imomdan boshqa loaqal uch kishi bo'lmak namozi jumaning ado shartlaridandur."
+ },
+ {
+  "topic": "Juma va shahar",
+  "q": "Ko'proq ulamolarning so'zlariga qaraganda, qanday yer shaharga hisob qilinur?",
+  "options": [
+   "Aholisining sanog'i o'n ming kishidan oshsa",
+   "Eng katta masjidiga jami odamlari sig'masa",
+   "Qozisi va podshosining o'rni bo'lsa",
+   "Ichinda to'rtta masjidi jomi' bo'lsa"
+  ],
+  "answer": 1,
+  "why": "Ko'proq ulamoning so'zlarig'a qarag'anda, hamma masjidlardan katta bo'lg'on masjidda jami odamlari sig'maydurg'on bo'lsa, qishloq nominda bo'lsa ham shaharg'a hisob qilinur."
+ },
+ {
+  "topic": "Ehtiyot peshin namozi",
+  "q": "Har jumadan so'ngra ehtiyot uchun to'rt raka'at namozi peshin o'qilmog'ining sababi nadur?",
+  "options": [
+   "Peshin namozining savobi ziyoda bo'lgani uchun",
+   "Payg'ambarimizdan sunnat qolib kelgani uchun",
+   "Jumaning maqbul bo'lmaslik ehtimoli bo'lgani uchun",
+   "Juma kuni ibodat ko'p qilinmog'i lozim bo'lgani uchun"
+  ],
+  "answer": 2,
+  "why": "Komil shahar bo'lmag'on joylarda yoki jumaning biror sharti topilmaslik ehtimoli bo'lg'on zamonlarda juma maqbul bo'lmay qolsa, juma kunida peshin ham o'qilmay qolmasligi uchun o'qilur."
+ },
+ {
+  "topic": "Tahiyatul masjid",
+  "q": "Tahiyatul masjid namozi faqat jumaga borganda o'qilurmi yo boshqa vaqtlarda ham o'qimak durustmi?",
+  "options": [
+   "Faqat juma kuni masjidga kirganda durustdur",
+   "Faqat iyd kunlarida kirganda durust bo'lur",
+   "Faqat ramazon oyida kirganda durust bo'lur",
+   "Har vaqt masjidga kirganda durustdur"
+  ],
+  "answer": 3,
+  "why": "Tahiyatul masjidni har vaqt masjidg'a kirg'onda o'qimak durustdur, g'oyatda savoblik namozdur."
+ },
+ {
+  "topic": "Juma xutbasi",
+  "q": "Namozi jumaning xutbasi qaysi zamonda o'qilur?",
+  "options": [
+   "Avvalgi to'rt raka'at sunnatdan so'ngra",
+   "Ikki raka'at farz namoz o'qilgandan so'ngra",
+   "Oxirgi to'rt raka'at sunnatdan so'ngra",
+   "Tahiyatul masjid o'qilmasdan ilgari"
+  ],
+  "answer": 0,
+  "why": "Jumaning avvalgi to'rt raka'at sunnati o'qilg'ondan so'ngra xutba o'qilur."
+ },
+ {
+  "topic": "Juma xutbasi",
+  "q": "Imom juma kuni necha xutba o'qir va ikki xutbaning orasida na qilur?",
+  "options": [
+   "Bir xutba o'qir, oxirida bir oz o'lturur",
+   "Ikki xutba o'qir, orasida bir oz o'lturur",
+   "Uch xutba o'qir, orasida bir oz o'lturur",
+   "Ikki xutba o'qir, orasida duo o'qib turur"
+  ],
+  "answer": 1,
+  "why": "Imom ikki xutba o'qir; ikki xutbaning orasida bir andak zamon o'lturib turar."
+ },
+ {
+  "topic": "Xutba vaqtidagi odob",
+  "q": "Bir kishi imom minbarga chiqib xutba o'qib turgan vaqtda masjidga kirsa, na qilur?",
+  "options": [
+   "Avval tahiyatul masjid namozini o'qib olur",
+   "To'rt raka'at sunnatni tezlik ila o'qib olur",
+   "Masjiddan chiqib, xutba tamom bo'lishini kutur",
+   "Kirgan holicha xutbaga quloq solib o'lturur"
+  ],
+  "answer": 3,
+  "why": "Kirg'on holincha xutbag'a quloq solib o'lturg'ay; tahiyatul masjidini va jumaning to'rt raka'at sunnatini o'qimas."
+ },
+ {
+  "topic": "Iyd kunlari",
+  "q": "Iydi fitr qaysi oyning qaysi kunida bo'lur?",
+  "options": [
+   "Shavvol oyining birinchi kunida bo'lur",
+   "Ramazon oyining oxirgi kunida bo'lur",
+   "Zulhijja oyining o'ninchi kunida bo'lur",
+   "Muharram oyining birinchi kunida bo'lur"
+  ],
+  "answer": 0,
+  "why": "Iydi fitr ramazon oyi tamom bo'lg'ondan so'ngra Shavvolning birinchi kunida bo'lur."
+ },
+ {
+  "topic": "Iyd kuni sunnatlari",
+  "q": "Iydi qurbon kunida tong otgandan so'ngra qurbon namozi ado qilinguncha na qilmak sunnatdur?",
+  "options": [
+   "Biror shirin taom birla iftor qilmak sunnatdur",
+   "Hech taom tanovul qilmasdan turmak sunnatdur",
+   "Qurbonlik go'shtidan tanovul qilmak sunnatdur",
+   "Sadaqai fitrni tarqatib bermak sunnatdur"
+  ],
+  "answer": 1,
+  "why": "Iyd qurbon kunida tong otg'ondan so'ngra qurbon namozini ado qilg'uncha ro'za kishig'a o'xshash hech biror taom va yo sharob tanovul qilmasdan turmak sunnatdur."
+ },
+ {
+  "topic": "Iyd namozi vaqti",
+  "q": "Namozi iydning vaqti qachondan boshlanur?",
+  "options": [
+   "Oftob chiqmasdan, tong yaxshi yorishgach",
+   "Oftob qiyomdan og'ib ketib bo'lgach",
+   "Oftob botmoqqa bir soat qadar qolgach",
+   "Oftob chiqib, uch gaz ko'tarilgach"
+  ],
+  "answer": 3,
+  "why": "Oftob chiqib, uch gaz ko'tarilg'ondan boshlab qiyomig'acha namozi iydning vaqtidur; qiyom vaqtida o'qib bo'lmas."
+ },
+ {
+  "topic": "Iyd namozi",
+  "q": "Iyd namozlari uchun azon va iqomat darkor bo'lurmu?",
+  "options": [
+   "Darkor bo'lmas, Assalotu deb qichqirilur",
+   "Darkor bo'lur, muazzin azon aytib chaqirur",
+   "Faqat iqomat aytilur, azon aytilmay qolur",
+   "Faqat azon aytilur, iqomat aytilmay qolur"
+  ],
+  "answer": 0,
+  "why": "Iyd namozlari uchun azon va iqomat darkor bo'lmas; muazzin minorag'a chiqib bir necha martaba Assalotu deb qichqirur."
+ },
+ {
+  "topic": "Iyd namozi xutbasi",
+  "q": "Iyd namozlarida xutba o'qimak qaysi hukmdadur?",
+  "options": [
+   "Shart bo'lgani uchun farzdur",
+   "Shart emas, balki sunnatdur",
+   "Shart emas, ammo vojibdur",
+   "Shart bo'lgani uchun vojibdur"
+  ],
+  "answer": 1,
+  "why": "Iyd namozlarida xutba o'qimak shart emasdur, balki sunnatdur; xutba o'qilmay qolsa ham namoz durust bo'lur, lekin makruhdur."
+ },
+ {
+  "topic": "Iyd namozi ta'xiri",
+  "q": "Biror uzr sababi ila iyd namozini o'z kunidan kechiktirib o'qimak qay darajada durust bo'lur?",
+  "options": [
+   "Har ikkisini ham bir kungacha ta'xir qilmak durustdur",
+   "Har ikkisini ham uch kungacha ta'xir qilmak durustdur",
+   "Fitrni bir kun, qurbonni uch kun ta'xir durustdur",
+   "Ikkisini ham aslo ta'xir qilmak durust bo'lmasdur"
+  ],
+  "answer": 2,
+  "why": "Iydi fitr namozini o'z kunidan birgina kun ta'xir qilmak durustdur, andan ziyoda durust emas; ammo iydi qurbon namozini uch kungacha ta'xir qilmak durustdur."
+ },
+ {
+  "topic": "Iyd qurbon kunlari",
+  "q": "Tarbiya kuni nima voqea bo'lgan kundur?",
+  "options": [
+   "Ibrohim alayhissalom tushini anglagan kundur",
+   "Ismoil alayhissalom ozod qilingan kundur",
+   "Jabroil alayhissalom qo'y keltirgan kundur",
+   "Ibrohim alayhissalom tush ko'rgan kundur"
+  ],
+  "answer": 3,
+  "why": "Tarbiya kuni - hazrati Ibrohim alayhissalom o'g'li Ismoil alayhissalomni qurbon qilmak haqqinda tush ko'rub, bu nechuk tush deb fikr va andishag'a tushg'on kundur."
+ },
+ {
+  "topic": "Takbiri tashriq",
+  "q": "Takbiri tashriq aytmak jamoat birla o'qilganda vojib bo'lurmi yo tanho o'qilganda ham vojib bo'lurmi?",
+  "options": [
+   "Har ikkisida ham vojib bo'lur",
+   "Faqat jamoat birla vojib bo'lur",
+   "Faqat tanho o'qilganda vojib bo'lur",
+   "Hech qaysisida ham vojib bo'lmas"
+  ],
+  "answer": 0,
+  "why": "Jamoat birla o'qilg'onda ham vojib bo'lur, tanho o'qilg'onda ham vojib bo'lur."
+ },
+ {
+  "topic": "Namozi tarovih",
+  "q": "Namozi tarovih nechuk amaldur?",
+  "options": [
+   "Faqat erkaklarga lozim vojibdur",
+   "Erkak-xotunlarga lozim sunnatdur",
+   "Erkak-xotunlarga farzi ayndur",
+   "Faqat xotunlarga lozim mustahabdur"
+  ],
+  "answer": 1,
+  "why": "Namozi tarovih erkaklarga ham va xotunlarg'a ham o'qimakligi lozim sunnat bo'lg'on amaldur."
+ },
+ {
+  "topic": "Tarovih tartibi",
+  "q": "Namozi tarovih necha raka'atdan o'qilib, jami necha salom bilan tamom bo'lur?",
+  "options": [
+   "To'rt raka'atdan, o'n salom birla",
+   "Uch raka'atdan, olti salom birla",
+   "Ikki raka'atdan, o'n salom birla",
+   "Ikki raka'atdan, besh salom birla"
+  ],
+  "answer": 2,
+  "why": "Ikki raka'atdan o'qib, har ikki raka'atda qa'dag'a o'lturub salom berur; majmui o'n salom birla tamom bo'lur. Ikki raka'atni bir salom birla o'qimak afzaldur."
+ },
+ {
+  "topic": "Tarovih vaqti",
+  "q": "Namozi xuftonni o'qimasdan namozi tarovihni o'qimak durust bo'lurmi?",
+  "options": [
+   "Albatta durust bo'lur",
+   "Makruh bo'lsa ham bo'lur",
+   "Faqat uzr birla bo'lur",
+   "Aslo durust bo'lmas"
+  ],
+  "answer": 3,
+  "why": "Namozi xuftonni o'qimasdan tarovihni o'qimak durust bo'lmas."
+ },
+ {
+  "topic": "Tarovihda qiroat",
+  "q": "Ramazon oyi ichida namozi tarovihda Qur'onni necha martaba xatm qilmak sunnatdur?",
+  "options": [
+   "Uch martaba xatm qilmak sunnatdur",
+   "Bir martaba xatm qilmak sunnatdur",
+   "Ikki martaba xatm qilmak sunnatdur",
+   "O'ttiz martaba xatm qilmak sunnatdur"
+  ],
+  "answer": 1,
+  "why": "Xulosa, Ramazon ichida Qur'onni bir martaba xatm qilmak sunnatdur."
+ },
+ {
+  "topic": "Namozi janoza shartlari",
+  "q": "Namozi janozaning shartlari nechtadur?",
+  "options": [
+   "Olti adaddur",
+   "Yetti adaddur",
+   "Sakkiz adaddur",
+   "O'n ikki adaddur"
+  ],
+  "answer": 2,
+  "why": "Namozi janozaning shartlari sakkizdur: tahoratlik bo'lmak, badani pok bo'lmak, libosi pok bo'lmak, oyoq qo'yg'on yeri pok bo'lmak, avrati berk bo'lmak, qiblag'a qarab turmak, niyat qilmak va mayyit yuvilg'on bo'lmak."
+ },
+ {
+  "topic": "Namozi janoza tartibi",
+  "q": "Namozi janoza o'qilganda mayyit qay yerda bo'lur?",
+  "options": [
+   "O'quvchilarning orqasida, sharq tarafida",
+   "Imomning o'ng tarafida, yon tomonda",
+   "O'quvchilarning oldinda, qibla tarafda",
+   "Jamoatning ichida, o'rta safda"
+  ],
+  "answer": 2,
+  "why": "Namozi janoza o'qig'uvchilarning oldinda, qibla tarafida bo'lur; imom esa mayyitning ko'kragi to'g'risida turar."
+ },
+ {
+  "topic": "Janoza va tahorat",
+  "q": "Janoza hozir bo'lib qolib, tahoratga mashg'ul bo'lsa namozga yetishmaslik ehtimoli bo'lgan kishi na qilur?",
+  "options": [
+   "Tahorat qilib, janozani o'qimay qolur",
+   "Tahoratsiz turib, janozani o'qib olur",
+   "Tayammum qilib, janozani o'qib olur",
+   "Janozani tark qilib, duo o'qib turur"
+  ],
+  "answer": 2,
+  "why": "Agar janoza hozir bo'lib qolsa, lekin tahorati bo'lmasa va tahoratg'a mashg'ul bo'lsa namozi janozag'a yetishmaslik ehtimoli bo'lsa, tayammum qilib namozi janozani o'qir."
+ },
+ {
+  "topic": "Istisqo namozi",
+  "q": "Istisqo so'zining ma'nosi nadur?",
+  "options": [
+   "Allohdan yomg'ir tilamak demakdur",
+   "Allohdan yaxshilik tilamak demakdur",
+   "Allohdan mag'firat tilamak demakdur",
+   "Allohdan hojat tilamak demakdur"
+  ],
+  "answer": 0,
+  "why": "Istisqo demak - ALLOH Ta'olodan yomg'ir tilamak demakdur."
+ },
+ {
+  "topic": "Kusuf namozi",
+  "q": "Kusuf namozi qanday holda va qayerda o'qiladur?",
+  "options": [
+   "Oftob tutilganda, masjidda jamoat birla",
+   "Oy tutilganda, har kim uyida yolg'iz o'zi",
+   "Zilzila bo'lganda, sahroga chiqib jamoat birla",
+   "Yomg'ir yog'maganda, masjidda yolg'iz o'zi"
+  ],
+  "answer": 0,
+  "why": "Kusuf namozi - oftob tutilib, nuri ketg'onda imom jamoat ila masjidda o'qiladurg'on ikki raka'at nafl namozdur."
+ },
+ {
+  "topic": "Istixora namozi",
+  "q": "Istixora namozi qanday holatda o'qiladurgan namozdur?",
+  "options": [
+   "Bir ulug' ishda shubhaga tushilgan holdadur",
+   "Bir ne'mat yetib, shukr qilingan holdadur",
+   "Bir gunoh qilib, pushaymon bo'lgan holdadur",
+   "Bir hojat talab qilinmoqchi bo'lgan holdadur"
+  ],
+  "answer": 0,
+  "why": "Istixora namozi - bir ulug'roq ishni qilmak xayrlik bo'lurmu va yo xayrlik bo'lmasmi deb shubhag'a tushilg'on zamonda o'qiladurg'on ikki raka'at nafl namozdur."
+ },
+ {
+  "topic": "Ro'za",
+  "q": "Dini islomda farz bo'lg'on ulug' ibodatlarning uchinchisi nadur?",
+  "options": [
+   "Ramazon oyida har kuni ro'za tutmakdur",
+   "Molidan har yili albatta zakot bermakdur",
+   "Umrida bir martaba haj qilib kelmakdur",
+   "Har kuni besh vaqt namoz o'qub turmakdur"
+  ],
+  "answer": 0,
+  "why": "Kitobda ulug' ibodatlarning uchinchisi ramazon oyida har kuni ro'za tutmak deb ko'rsatilmishdur."
+ },
+ {
+  "topic": "Ro'zaga niyat",
+  "q": "Ro'zag'a niyat qilmak eng kech qay vaqtg'acha durust bo'lur?",
+  "options": [
+   "Oftob botquncha niyat durust bo'lur",
+   "Peshin vaqtig'acha niyat durust bo'lur",
+   "Katta choshgohg'acha durust bo'lur",
+   "Asr vaqtig'acha niyat durust bo'lur"
+  ],
+  "answer": 2,
+  "why": "Subh bo'lg'ondan so'ngra katta choshgohgacha niyat qilsa ham durust bo'lur, andan so'ngra niyat qilmak durust bo'lmas."
+ },
+ {
+  "topic": "Iftor",
+  "q": "Ro'zani tamom qilg'onda qanday taomlar birla iftor qilmak mustahabdur?",
+  "options": [
+   "Sho'rvag'a o'xshash issiqroq taomlar birla",
+   "Xurmog'a o'xshash shirin taomlar birla",
+   "Nong'a o'xshash quruq taomlar birla",
+   "Sutg'a o'xshash suyuq taomlar birla"
+  ],
+  "answer": 1,
+  "why": "Olov tegmagan biror taom yo suv ila iftor qilinur, xurmog'a o'xshash shirin taomlar birla iftor qilmak mustahabdur."
+ },
+ {
+  "topic": "Ro'za sunnatlari",
+  "q": "Oftob botqoch namozi shomni o'qumasdan ilgari iftor qilmak qaysi hukmdadur?",
+  "options": [
+   "Vojib amaldur",
+   "Makruh amaldur",
+   "Muboh amaldur",
+   "Sunnat amaldur"
+  ],
+  "answer": 3,
+  "why": "Ro'za sunnatlari qatorida oftob botqoch namozi shomni o'qumasdan ilgari iftor qilmak sanalmishdur."
+ },
+ {
+  "topic": "Ro'za makruhlari",
+  "q": "Quyidagilardan qaysi biri ro'za tutg'on kishig'a makruh bo'lur?",
+  "options": [
+   "Ko'zg'a surma tortib qo'ymak",
+   "Suv ichig'a sho'ng'ib turmak",
+   "Misvoq iste'mol qilib turmak",
+   "Sobun ila badanni poklamak"
+  ],
+  "answer": 1,
+  "why": "Hammomga tushmak va suv ichig'a sho'ng'imak ro'zadorg'a makruh sanalmishdur, surma tortmak, misvoq va sobun esa durustdur."
+ },
+ {
+  "topic": "Ro'za mufsidlari",
+  "q": "Ro'za tutg'on kishi qay miqdordagi taom yo davoni yutsa ham ro'zasi buzulur?",
+  "options": [
+   "Kunjut qadar bo'lsa buzulur",
+   "No'xat qadar bo'lsa buzulur",
+   "Bir luqma bo'lsa buzuladur",
+   "Bir hovuchdan ko'p bo'lsa buzulur"
+  ],
+  "answer": 0,
+  "why": "Kitobda kunjut qadar bo'lsa ham taom va yo davo yutmak ro'zani buzar deb bayon qilinmishdur."
+ },
+ {
+  "topic": "Ro'za qazosi",
+  "q": "Ro'zani qazo qilmak na qilmakdur?",
+  "options": [
+   "Har kun uchun bir misking'a fidya bermakdur",
+   "Ramazondan so'ngra oltmish kun ro'za tutmakdur",
+   "Buzulg'on ro'za o'rnig'a ro'za tutmakdur",
+   "Har bir kun uchun bir qul ozod qilmakdur"
+  ],
+  "answer": 2,
+  "why": "Buzulg'on ro'zasini o'rnig'a ramazondan so'ngra ro'za tutmakdur, necha kun buzulg'on bo'lsa o'shal qadar kun tutar."
+ },
+ {
+  "topic": "Ro'za kafforati",
+  "q": "Kaffora uchun ro'za tuta boshlag'on kishi oltmishg'a yetmasdan biror kun tutmay qolsa na qilur?",
+  "options": [
+   "Faqat qolg'on kunlarini tutub qo'yar",
+   "Oltmish misking'a taom berub qo'yar",
+   "Bir qul ozod qilmog'i lozim bo'lur",
+   "Yang'idan boshlab oltmish kun tutar"
+  ],
+  "answer": 3,
+  "why": "Kaffora uchun yangidan boshlab 60 kun muttasil ro'za tutar, avvalig'a tutg'on ro'zasi kafforatg'a hisob qilinmas."
+ },
+ {
+  "topic": "Ro'za kafforati",
+  "q": "Ramazon ro'zasidan bir necha kunni fosid qilg'on kishig'a necha kaffora lozim bo'lur?",
+  "options": [
+   "Har bir fosid kun uchun bir kaffora",
+   "Har ikki kun uchun bitta kaffora",
+   "Hammasi uchun bir kaffora lozim",
+   "Hech qanday kaffora lozim bo'lmas"
+  ],
+  "answer": 2,
+  "why": "Har bir fosid qilg'on kun uchun bir kundan qazo tutar, andan so'ngra necha kun fosid qilg'on bo'lsa hammasi uchun bir kaffora lozim bo'lur."
+ },
+ {
+  "topic": "Ro'za mufsidlari",
+  "q": "Ro'za tutg'on kishining halqumig'a chang-g'ubor yo tutun kirsa na bo'lur?",
+  "options": [
+   "Buzulur, qazo ham kaffora lozim",
+   "Buzulmas, qazo ham lozim bo'lmas",
+   "Buzulmas, ammo qazo lozim bo'lur",
+   "Buzulur, ammo faqat qazo lozim bo'lur"
+  ],
+  "answer": 1,
+  "why": "Halqumiga chang-g'ubor yo tufrog' va yo jun va yo tutung'a o'xshash narsa kirsa ro'za buzulmas, qazo ham kaffora ham lozim emas."
+ },
+ {
+  "topic": "Ro'za fidyasi",
+  "q": "Qornida bolasi bor yo bola emizaturg'on xotun zarardan xavf qilsa na qilur?",
+  "options": [
+   "Ro'zasini tutar, so'ngra fidya berur",
+   "Ro'zasini tutmasa ham durust, fidya berur",
+   "Ro'zasini tutar, aslo qazosi lozim emas",
+   "Ro'zasini tutmasa durust, qazosini tutar"
+  ],
+  "answer": 3,
+  "why": "Zarar bo'lmakdan xavf qilsa ro'za tutmaslik durust bo'lur, lekin zarar yetmaslik bo'lg'ondan so'ngra ro'zalarining qazosini tutar."
+ },
+ {
+  "topic": "Musofir ro'zasi",
+  "q": "Musofir kishig'a ro'za tutmaslik durust bo'lurmi?",
+  "options": [
+   "Durust bo'lur, so'ngra qazosini tutar",
+   "Durust bo'lmas, albatta tutmog'i shart",
+   "Durust bo'lur, so'ngra fidyasini berur",
+   "Durust bo'lur, hech narsa lozim bo'lmas"
+  ],
+  "answer": 0,
+  "why": "Safar ko'p mashaqqat bo'lmag'on holda ro'zani tutmak afzaldur, tutmasa ham durust bo'lur, safardan qaytg'ondan so'ngra qazosini tutar."
+ },
+ {
+  "topic": "Ro'za fidyasi",
+  "q": "Ro'za fidyasi uchun vasiyat qilg'on mayyitning qolg'on molidan na qadari sarf qilinur?",
+  "options": [
+   "Molining yarmidan berilur",
+   "Molining o'ndan biridan berilur",
+   "Molining uch bo'lagidan biri",
+   "Molining qirqdan biridan berilur"
+  ],
+  "answer": 2,
+  "why": "O'shal mayyitning qolg'on molini uch bo'lagini bir bo'lagidan fidya berilur deb bayon qilinmishdur."
+ },
+ {
+  "topic": "Nazr ro'za",
+  "q": "Qayu kun tutulmaklig'i tayin qilinmag'on nazr ro'zag'a qachon niyat qilinur?",
+  "options": [
+   "Tong otg'uncha niyat qilib qolur",
+   "Katta choshgohg'acha niyat qilsa bo'lur",
+   "Peshin vaqtig'acha niyat qilur",
+   "Xohlag'on vaqtida niyat qilur"
+  ],
+  "answer": 0,
+  "why": "Qayu kun tutulmaklig'i tayin qilinmag'on nazr bo'lsa, tong otg'uncha niyat qilib qolmak lozimdur, andin so'ngra bo'lmas."
+ },
+ {
+  "topic": "Nafl ro'za",
+  "q": "Nafl ro'za tutmak xususan qaysi kunlarda ko'p savoblik mustahab bo'lur?",
+  "options": [
+   "Ikki iyd va tashriq kunlarida",
+   "Panjshanba va dushanba kunlarida",
+   "Iydi qurbondan keyingi uch kunda",
+   "Yolg'uz juma va shanba kunlarida"
+  ],
+  "answer": 1,
+  "why": "Xususan panjshanba va dushanba kunlarda, ham oshur, urg'aib, baroat va arafa kunlarda nafl ro'za tutmak ko'p savoblik mustahab amallardandur."
+ },
+ {
+  "topic": "Nafl ro'za",
+  "q": "Mehmon kelg'on sababdan nafl ro'zani buzmak qay holda durust bo'lur?",
+  "options": [
+   "Oftob botquncha har vaqt durust bo'lur",
+   "Zavoldan so'ngra bo'lsa durust bo'lur",
+   "Hech qanday holda durust bo'lmaydur",
+   "Zavoldan ilgari bo'lsa durust bo'lur"
+  ],
+  "answer": 3,
+  "why": "Mehmon bo'lg'on kishining ko'nglig'a og'ir kelgudek bo'lsa, zavoldan, ya'ni oftob og'ishdan ilgari bo'lsa buzmak durust bo'lur."
+ },
+ {
+  "topic": "Nafl ro'za",
+  "q": "Bir kishi shuru' qilg'on nafl ro'zasini buzsa na qilmak lozim bo'lur?",
+  "options": [
+   "Oltmish kun kaffora tutmog'i lozim",
+   "Bir misking'a fidya bermog'i lozim",
+   "So'ngra qazosini tutmog'i lozim",
+   "Hech narsa qilmog'i lozim bo'lmas"
+  ],
+  "answer": 2,
+  "why": "Buzulg'on nafl ro'zasini so'ngra qazosini tutmak lozimdur deb bayon qilinmishdur."
+ },
+ {
+  "topic": "Oy ko'rmak",
+  "q": "Sha'bon oyining yigirma to'qqizinchi kunida yangi oy ko'rulmasa na qilinur?",
+  "options": [
+   "Sha'bon o'ttizg'a to'ldurulur",
+   "Sha'bon yigirma to'qqizda tugar",
+   "O'shal kun ramazon boshi bo'lur",
+   "Sha'bon o'ttiz birg'a to'ldurulur"
+  ],
+  "answer": 0,
+  "why": "Sha'bon oyini 30 g'a to'ldurub 31-kun ramazon boshi bo'lmakg'a hisob qilinur."
+ },
+ {
+  "topic": "Oy ko'rmak",
+  "q": "Oy ko'rmakda guvohligi qabul qilinaturg'on odil kishi nechuk kishidur?",
+  "options": [
+   "Har kuni nafl ro'za tutg'uchi kishi",
+   "Ulug' gunohlardan o'zini saqlag'uchi",
+   "Nisobg'a yetkudek moli bo'lg'on kishi",
+   "Beshala namozni jamoat ila o'qug'uchi"
+  ],
+  "answer": 1,
+  "why": "Odil kishi ulug' gunohlardan o'zini saqlag'uchi bolig' va oqil va ham komil musulmon bo'lg'on kishidur."
+ },
+ {
+  "topic": "Shak kuni",
+  "q": "Shak kunida har bir kishig'a na qilmak lozim bo'lur?",
+  "options": [
+   "Ramazon niyati ila ro'za tutmak lozim",
+   "Yemak-ichmakg'a mashg'ul bo'lmak lozim",
+   "Iyd namozini o'qub qo'ymak lozim bo'lur",
+   "Zavolg'acha ro'za kabi bo'lub turmak"
+  ],
+  "answer": 3,
+  "why": "Har bir kishi zavol vaqtidan ilgarig'acha oy ko'rulg'on xabari kelib qolur deb ro'za kabi bo'lub turmagi lozimdur."
+ },
+ {
+  "topic": "I'tikof",
+  "q": "I'tikof nadur?",
+  "options": [
+   "Niyat va ro'za birla masjidda iqomat qilmakdur",
+   "Ro'za tutub o'z uyida yolg'uz o'lturub turmakdur",
+   "Kechalarda masjidg'a borib tahajjud o'qumakdur",
+   "Ramazon oyida Qur'onni boshdan xatm qilmakdur"
+  ],
+  "answer": 0,
+  "why": "I'tikof niyat va ro'za birla masjidi jamoatda iqomat aytib umr kechurmakdur."
+ },
+ {
+  "topic": "I'tikof",
+  "q": "I'tikof qilmak erkak kishilarg'a qaysi hukmdadur?",
+  "options": [
+   "Har erkakka farz bo'lur",
+   "Har erkakka vojib bo'lur",
+   "Har erkakka sunnatdur",
+   "Har erkakka muboh bo'lur"
+  ],
+  "answer": 2,
+  "why": "Kitobda i'tikof qilmak har bir erkakg'a sunnatdur deb javob berilmishdur."
+ },
+ {
+  "topic": "I'tikof",
+  "q": "I'tikof qilg'on kishi uzrsiz dunyo ishi uchun masjiddan chiqib qancha vaqt o'tkarsa i'tikofi buzulur?",
+  "options": [
+   "Bir soat qadar vaqt o'tkarsa",
+   "Olti soat qadar vaqt o'tkarsa",
+   "Uch soat qadar vaqt o'tkarsa",
+   "O'n ikki soat qadar vaqt o'tkarsa"
+  ],
+  "answer": 1,
+  "why": "Uzrsiz biror dunyo ishi uchun masjiddan chiqib olti soat qadar vaqt o'tkarsa i'tikof buzulur, boshqadan i'tikof boshlamak lozim bo'lur."
+ },
+ {
+  "topic": "Zakot",
+  "q": "Dini islomda farz bo'lg'on ulug' ibodatlarning to'rtinchisi nadur?",
+  "options": [
+   "Ramazonda ro'za tutmakdur",
+   "Har kuni namoz o'qumakdur",
+   "Umrida bir haj qilmakdur",
+   "Molig'a zakot bermakdur"
+  ],
+  "answer": 3,
+  "why": "Ulug' ibodatlarning to'rtinchisi molig'a zakot bermakdur deb ko'rsatilmishdur."
+ },
+ {
+  "topic": "Zakot shartlari",
+  "q": "Nechuk kishig'a zakot bermak farz bo'lur?",
+  "options": [
+   "Bolig' va oqil bo'lg'on boy kishig'a",
+   "Har qanday musulmon bo'lg'on kishig'a",
+   "Sabiy va devona bo'lg'on boy kishig'a",
+   "Faqir va miskin bo'lg'on kishilarg'a"
+  ],
+  "answer": 0,
+  "why": "Bolig' va oqil va musulmon bo'lg'on boy kishig'a zakot bermak farz bo'lur, sabiy bola va devonag'a farz bo'lmas."
+ },
+ {
+  "topic": "Zakot shartlari",
+  "q": "Bir kishining 200 so'm aqchasi bo'lub, 100 so'm qarzi bo'lsa, qanchasidan zakot berur?",
+  "options": [
+   "Butun 200 so'mdan zakot berur",
+   "Ortub qolg'on 100 so'm uchun berur",
+   "Hech qanchasidan zakot bermay qo'yar",
+   "Faqat qarzi miqdorincha berur"
+  ],
+  "answer": 1,
+  "why": "Qarzg'a tegishlik 100 so'mdan bermas, ortqon 100 so'm uchun berur deb ko'rsatilmishdur."
+ },
+ {
+  "topic": "Zakot va hayvonlar",
+  "q": "Quyidagi hayvonlarning qaysi biridan zakot berilmas?",
+  "options": [
+   "Sahroda o'tlaydurg'on qo'ydan",
+   "Sahroda o'tlaydurg'on tuyadan",
+   "Sahroda o'tlaydurg'on eshakdan",
+   "Sahroda o'tlaydurg'on sigir-xo'kizdan"
+  ],
+  "answer": 2,
+  "why": "Xachir, eshak va ohug'a o'xshash hayvonlardan zakot berilmas deb bayon qilinmishdur."
+ },
+ {
+  "topic": "Zakot nisobi",
+  "q": "Kumushning zakot nisobi na qadardur?",
+  "options": [
+   "Yigirma misqol, ya'ni qirq tanga",
+   "Yuz tanga, ya'ni yetmish misqol",
+   "Uch yuz tanga, ya'ni ikki yuz misqol",
+   "Ikki yuz tanga, ya'ni 140 misqol"
+  ],
+  "answer": 3,
+  "why": "200 tanga, ya'ni 140 misqol qadar kumushi bor kishig'a ushbu kumushdan zakot bermak farzdur."
+ },
+ {
+  "topic": "Zakot nisobi",
+  "q": "Kitobdagi hisobg'a qarag'anda hojati asliyadan ziyoda necha so'm aqchasi bor kishig'a zakot farz bo'lur?",
+  "options": [
+   "O'n so'm chamasi bo'lsa farz bo'lur",
+   "Yigirma so'm chamasi bo'lsa farzdur",
+   "O'ttiz so'm chamasi bo'lsa farzdur",
+   "Bir yuz so'm chamasi bo'lsa farzdur"
+  ],
+  "answer": 2,
+  "why": "Hojati asliyadan ziyoda 30 so'm sof o'z aqchasi bor kishig'a zakot bermak farzdur deb bayon qilinmishdur."
+ },
+ {
+  "topic": "Zakot nisobi",
+  "q": "Bir kishining oltuni, kumushi va sotilaturg'on moli tanho tanho nisobg'a yetmasa na qilinur?",
+  "options": [
+   "Hech qaysisidan zakot berilmaydur",
+   "Majmuini qo'shib hisob qilinadur",
+   "Faqat oltunidan hisob qilinadur",
+   "Kelasi yilg'a qoldirilib qo'yilur"
+  ],
+  "answer": 1,
+  "why": "Mazkur mollarning majmuini bir-biriga qo'shib hisob qilinur, agar bahosi kumush hisobig'a yetsa zakot bermak farz bo'lur."
+ },
+ {
+  "topic": "Qo'y zakoti",
+  "q": "Bir kishining 121 dan 200 g'acha qo'yi bo'lsa, zakotg'a necha qo'y berilur?",
+  "options": [
+   "Bir adad qo'y berilur",
+   "Uch adad qo'y berilur",
+   "To'rt adad qo'y berilur",
+   "Ikki adad qo'y berilur"
+  ],
+  "answer": 3,
+  "why": "121 qo'ydan to 200 qo'yg'acha 2 qo'y berilur deb bayon qilinmishdur."
+ },
+ {
+  "topic": "Sigir zakoti",
+  "q": "Sigirning zakot nisobi necha adaddur?",
+  "options": [
+   "O'ttiz adaddur",
+   "Yigirma adaddur",
+   "Qirq adaddur",
+   "Oltmish adaddur"
+  ],
+  "answer": 0,
+  "why": "30 adaddur, ya'ni 30 ta sigiri bor kishig'a zakot bermak farz bo'lur."
+ },
+ {
+  "topic": "Ot zakoti",
+  "q": "Otning zakot nisobi na qadardur?",
+  "options": [
+   "Bir adaddur, o'shal baytal bo'lmog'i shart",
+   "Besh adaddur, biri baytal bo'lmog'i shart",
+   "Ikki adaddur, biri baytal bo'lmog'i shart",
+   "O'n adaddur, biri baytal bo'lmog'i shart"
+  ],
+  "answer": 2,
+  "why": "Otning nisobi ikki adaddur, lekin ikkovi va yo biri baytal bo'lmagi shartdur."
+ },
+ {
+  "topic": "Nisobga yil to'lmak",
+  "q": "Bir faqir kishining qo'lig'a nisob miqdorincha mol kirsa, qay zamondan zakot farz bo'lur?",
+  "options": [
+   "Mol kirg'on kunning o'zidan farzdur",
+   "Bir yil to'lg'ondan so'ngra farzdur",
+   "Bir oy to'lg'ondan so'ngra farz bo'lur",
+   "Besh yil to'lg'ondan so'ngra farzdur"
+  ],
+  "answer": 1,
+  "why": "Bir yil to'lg'ondan so'ngra zakot bermak farz bo'lur, andan so'ngra shul mol kam bo'lub qolmasa har yili berib turadur."
+ },
+ {
+  "topic": "Zakot niyati",
+  "q": "Sadaqa deb berilg'on aqchani so'ngra zakotg'a hisob qilmak durust bo'lurmi?",
+  "options": [
+   "Durust bo'lmas, niyat shartdur",
+   "Durust bo'lur, sadaqa zakotdur",
+   "Durust bo'lur, niyat shart emas",
+   "Durust bo'lmas, ammo nafl bo'lur"
+  ],
+  "answer": 0,
+  "why": "Zakot deb niyat qilinmasdan berilg'on sadaqa zakotdan hisob qilinmas, sadaqaning zakot bo'lmog'ig'a niyat shartdur."
+ },
+ {
+  "topic": "Zakot kimlarga beriladi",
+  "q": "Faqirlarg'a osh qilib oshatsa, zakotdan hisob qilinurmi?",
+  "options": [
+   "Hisob qilinur, taom ham moldur",
+   "Hisob qilinur, faqirg'a yetkani kifoya",
+   "Hisob qilinmas, ammo yarmi bo'lur",
+   "Hisob qilinmas, mulk qilib berilmas"
+  ],
+  "answer": 3,
+  "why": "Osh qilib oshatmoq butunlay mulkidan chiqarib bermak emasdur, shul sababdan zakotdan hisob qilinmas."
+ },
+ {
+  "topic": "Zakot kimlarga beriladi",
+  "q": "Zakotg'a degan aqcha ila masjid yo maktab bino qilmak zakotdan hisob qilinurmi?",
+  "options": [
+   "Hisob qilinur, savobi ko'proqdur",
+   "Hisob qilinmas, durust bo'lmas",
+   "Hisob qilinur, ammo yarmi bo'lur",
+   "Hisob qilinmas, ushrdan bo'lur"
+  ],
+  "answer": 1,
+  "why": "Zakotg'a degan aqcha ila maktab, madrasa, masjid bino qilmak va yo ko'pruk yasamak zakotdan hisob qilinmas."
+ },
+ {
+  "topic": "Zakot va sadaqa",
+  "q": "Boy kishig'a berilg'on sadaqa nechuk hukmda bo'lur?",
+  "options": [
+   "Zakotdan hisob qilinadur",
+   "Nafl sadaqadan bo'ladur",
+   "Tuhfayu hadya hukmidadur",
+   "Ushrdan hisob qilinadur"
+  ],
+  "answer": 2,
+  "why": "Boy kishig'a berilg'on sadaqa zakotdan ham, nafl sadaqadan ham hisob qilinmas, balki tuhfayu hadya hukminda bo'lur."
+ },
+ {
+  "topic": "Ushr",
+  "q": "Nechuk mollarning ushrini bermak lozim bo'lur?",
+  "options": [
+   "Yomg'ir suvi birla o'sgan g'allalarning",
+   "Sahroda o'tlaydurg'on hayvonlarning",
+   "Sotilmakg'a niyat qiling'on savdo mollarining",
+   "Qo'lda saqlanaturg'on oltun-kumushning"
+  ],
+  "answer": 0,
+  "why": "Yomg'ir suvi ham jilg'a suvi birla o'sgan g'allalaru mevalarning va bedalarning ushrini bermak farz bo'lur."
+ },
+ {
+  "topic": "Ushr",
+  "q": "Ijarag'a olingan yerdan o'sgan ekinlarning ushrini kim berur?",
+  "options": [
+   "Yerning haqiqiy egasi berur",
+   "Ikkovi teng bo'lub berurlar",
+   "Hech kim bermas, ushr yo'qdur",
+   "Yerni ijarag'a olg'on kishi"
+  ],
+  "answer": 3,
+  "why": "Yerni ijarag'a olib ekin qilg'on kishi berur, ba'zi ulamolar yer egasi berur demishlar."
+ }
+]
